@@ -1,0 +1,239 @@
+//
+// Team Properties
+//
+//
+// FlagIcon
+//   Used in ChooseAdventure.xui
+//     - TitleSafeArea::EnemyFlags::EnemyFlag(1..7)
+//     - TitleSafeArea::ButtonsLeft::PlayerFlag
+//
+// XuiVictoryTexture
+//   Used in GameOver.xui
+//     - TitleSafeArea::MainExitScene::WinnerImage
+//
+// XuiFlagTexture
+//   Used in Hud.xui and HudQuarter.xui
+//     - HudMessage::MessageIcon
+//   and PlayerDetailsScreen.xui
+//     - TitleSafeArea::PlayerDetailsTabScene::Tab1::PlayerInfo::HumanTeamLogoImage
+//   and in SelectComputerPlayer.xui
+//     - TitleSafeArea::PlayerScene::TeamPanel::AITeamLogoImage
+//
+// HUDScoreTexture
+//   Used in GameOver.xui
+//     - TitleSafeArea::MainExitScene::ScoreList
+//   and Hud.xui
+//     - TitleSafeArea::TeamScores
+//
+// RosterImage
+//   Used in Player List shown in the lobby and in game player list
+//
+// FlagTexture
+//   Material name from Resources.txt
+//   Texture used to skin town ownership flag (identity_flag.X)
+//
+// SailTexture
+//   Material name from Resources.txt
+//   Texture drawn on player ships (Ship_Speed_01.x - Ship_Speed_04.x)
+//
+
+Team = 0
+	NameString = IDS_COLOR0
+	ColorRed = 159
+	ColorGreen = 4
+	ColorBlue = 2
+	FlagIcon = patch_red_had.png
+	XuiVictoryTexture = Team_red_hand_v.PNG
+	XuiFlagTexture = Team_Red_Hand_Flag.PNG
+	HUDScoreTexture = hud_team_red.png
+	RosterImage = Team0.png
+	FlagTexture = identity_flag_red.tga 
+	SailTexture = Ship_Sails_Red.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team0
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team0
+	VictoryString = IDS_Team0Wins
+	VictoryStringRandom = IDS_Team0WinsRandom
+	BaseEffect = VolcanoTeam0
+	RepairEffect = ShipRepair0
+	TownMiniMapIndex = 26
+	TownUnderAttackMiniMapIndex = 18
+	ShipMiniMapIndex = 42
+	ShipUnderAttackMiniMapIndex = 34
+	LairMiniMapIndex = 50
+TeamEnd
+
+Team = 1
+	NameString = IDS_COLOR1
+	ColorRed = 25
+	ColorGreen = 86
+	ColorBlue = 192
+	FlagIcon = patch_sea_devils.png
+	XuiFlagTexture = Team_Sea_Devils_Flag.PNG
+	XuiVictoryTexture = Team_sea_devils_v.PNG
+	HUDScoreTexture = hud_team_blue.png
+	RosterImage = Team1.png
+	FlagTexture = identity_flag_blue.tga 
+	SailTexture = Ship_Sails_Blue.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team1
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team1
+	VictoryString = IDS_Team1Wins
+	VictoryStringRandom = IDS_Team1WinsRandom
+	BaseEffect = VolcanoTeam1
+	RepairEffect = ShipRepair1
+	TownMiniMapIndex = 25
+	TownUnderAttackMiniMapIndex = 17
+	ShipMiniMapIndex = 41
+	ShipUnderAttackMiniMapIndex = 33
+	LairMiniMapIndex = 49
+TeamEnd
+
+Team = 2
+	NameString = IDS_COLOR2
+	ColorRed = 103
+	ColorGreen = 179
+	ColorBlue = 0
+	FlagIcon = patch_sea_serpents.png
+	XuiFlagTexture = Team_Sea_Serpents_Flag.PNG
+	XuiVictoryTexture = Team_sea_serpents_v.PNG
+	HUDScoreTexture = hud_team_green.png
+	RosterImage = Team2.png
+	FlagTexture = identity_flag_green.tga 
+	SailTexture = Ship_Sails_Green.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team2
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team2
+	VictoryString = IDS_Team2Wins
+	VictoryStringRandom = IDS_Team2WinsRandom
+	BaseEffect = VolcanoTeam2
+	RepairEffect = ShipRepair2
+	TownMiniMapIndex = 24
+	TownUnderAttackMiniMapIndex = 16
+	ShipMiniMapIndex = 40
+	ShipUnderAttackMiniMapIndex = 32
+	LairMiniMapIndex = 48
+TeamEnd
+
+Team = 3
+	NameString = IDS_COLOR3
+	ColorRed = 93
+	ColorGreen = 48
+	ColorBlue = 8
+	FlagIcon = patch_dirty_raiders.png
+	XuiFlagTexture = Team_Dirty_Raiders_Flag.PNG
+	XuiVictoryTexture = Team_dirty_raiders_v.PNG
+	HUDScoreTexture = hud_team_black.png
+	RosterImage = Team3.png
+	FlagTexture = identity_flag_brown.tga 
+	SailTexture = Ship_Sails_Brown.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team3
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team3
+	VictoryString = IDS_Team3Wins
+	VictoryStringRandom = IDS_Team3WinsRandom
+	BaseEffect = VolcanoTeam3
+	RepairEffect = ShipRepair3
+	TownMiniMapIndex = 31
+	TownUnderAttackMiniMapIndex = 23
+	ShipMiniMapIndex = 47
+	ShipUnderAttackMiniMapIndex = 39
+	LairMiniMapIndex = 55
+TeamEnd
+
+Team = 4
+	NameString = IDS_COLOR4
+	ColorRed = 239
+	ColorGreen = 170
+	ColorBlue = 0
+	FlagIcon = patch_gold_doubloons.png
+	XuiFlagTexture = Team_Gold_Doubloons_Flag.PNG
+	XuiVictoryTexture = Team_gold_doubloons_v.PNG
+	HUDScoreTexture = hud_team_yellow.png
+	RosterImage = Team4.png
+	FlagTexture = identity_flag_yellow.tga 
+	SailTexture = Ship_Sails_Yellow.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team4
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team4
+	VictoryString = IDS_Team4Wins
+	VictoryStringRandom = IDS_Team4WinsRandom
+	BaseEffect = VolcanoTeam4
+	RepairEffect = ShipRepair4
+	TownMiniMapIndex = 29
+	TownUnderAttackMiniMapIndex = 21
+	ShipMiniMapIndex = 46
+	ShipUnderAttackMiniMapIndex = 38
+	LairMiniMapIndex = 54
+TeamEnd
+
+Team = 5
+	NameString = IDS_COLOR5
+	ColorRed = 237
+	ColorGreen = 92
+	ColorBlue = 0
+	FlagIcon = patch_poison_talon.png
+	XuiFlagTexture = Team_Poison_Talon_Flag.PNG
+	XuiVictoryTexture = Team_poison_talon_v.PNG
+	HUDScoreTexture = hud_team_orange.png
+	RosterImage = Team5.png
+	FlagTexture = identity_flag_orange.tga 
+	SailTexture = Ship_Sails_Orange.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team5
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team5
+	VictoryString = IDS_Team5Wins
+	VictoryStringRandom = IDS_Team5WinsRandom
+	BaseEffect = VolcanoTeam5
+	RepairEffect = ShipRepair5
+	TownMiniMapIndex = 30
+	TownUnderAttackMiniMapIndex = 22
+	ShipMiniMapIndex = 45
+	ShipUnderAttackMiniMapIndex = 37
+	LairMiniMapIndex = 53
+TeamEnd
+
+Team = 6
+	NameString = IDS_COLOR6
+	ColorRed = 120
+	ColorGreen = 0
+	ColorBlue = 169
+	FlagIcon = patch_purple_rage.png
+	XuiFlagTexture = Team_Purple_Rage_Flag.PNG
+	XuiVictoryTexture = Team_purple_rage_v.PNG
+	HUDScoreTexture = hud_team_purple.png
+	RosterImage = Team6.png
+	FlagTexture = identity_flag_purple.tga 
+	SailTexture = Ship_Sails_Purple.bmp
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team6
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team6
+	VictoryString = IDS_Team6Wins
+	VictoryStringRandom = IDS_Team6WinsRandom
+	BaseEffect = VolcanoTeam6
+	RepairEffect = ShipRepair6
+	TownMiniMapIndex = 27
+	TownUnderAttackMiniMapIndex = 19
+	ShipMiniMapIndex = 43
+	ShipUnderAttackMiniMapIndex = 35
+	LairMiniMapIndex = 51
+TeamEnd
+
+Team = 7
+	NameString = IDS_COLOR7
+	ColorRed = 255
+	ColorGreen = 69
+	ColorBlue = 166
+	FlagIcon = patch_pink_death.png
+	XuiFlagTexture = Team_Pink_Death_Flag.PNG
+	XuiVictoryTexture = Team_pink_death_v.PNG
+	HUDScoreTexture = hud_team_pink.png
+	RosterImage = Team7.png
+	FlagTexture = identity_flag_pink.tga 
+	SailTexture = Ship_Sails_Pink.bmp 
+	YoureOnTeamString = IDS_YOU_ARE_ON_Team7
+	GamertagIsOnTeamString = IDS_GAMERTAG_IS_ON_Team7
+	VictoryString = IDS_Team7Wins	
+	VictoryStringRandom = IDS_Team7WinsRandom
+	BaseEffect = VolcanoTeam7
+	RepairEffect = ShipRepair7
+	TownMiniMapIndex = 28
+	TownUnderAttackMiniMapIndex = 20
+	ShipMiniMapIndex = 44
+	ShipUnderAttackMiniMapIndex = 36
+	LairMiniMapIndex = 52
+TeamEnd
+

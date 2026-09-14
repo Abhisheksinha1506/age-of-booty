@@ -1,0 +1,3298 @@
+EFX_Header
+
+	Version = 1
+	Texture = ParticleStrip.png
+	ImageSize = 64
+
+Emitter
+
+	Name = Emit1
+	Emit.Shape = Ring
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 2.972109, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0.658721
+	Emit.Range = 10
+	Particle.LifeTime = 4
+	Particle.LifeExtra = 0
+	Particle.Size = 2, 7.63745, 14.86056, 21.10757, 28.5259, 37.89642, 50
+	Particle.Spin = 1.012903
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 1, 1, 1, 1, 1, 0.5, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 4
+
+Emitter
+
+	Name = MissEmitter
+	Emit.Shape = Ring
+	Emit.Offset = 0, 20.50359, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.6451613
+	Emit.Rate = 40.3871
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 15.05376
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 27.09163, 27.88845, 25.0996, 23.90438, 19.52191, 10.35857, 0
+	Particle.Spin = 0
+	Particle.RGB = -128, -4144960, -4144960, -1, -1, -1, -1
+	Particle.Alpha = 0, 0.501992, 0.4621514, 0.3585657, 0.250996, 0.1394422, 0
+	Particle.Gravity = 4.838711
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = HitSmoke
+	Emit.Shape = Cone
+	Emit.Offset = 0, 125, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.9
+	Emit.Rate = 15
+	Emit.Count = 3
+	Emit.Speed = 74.81645, 58.07595, 48.17722, 38.27848, 29.39873, 22.70253, 19.35443
+	Emit.Angle = 0.25
+	Emit.Range = 12.09677
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 13.24915, 28.68644, 34.55932, 34.89492, 24.49152, 1
+	Particle.Spin = 6.28
+	Particle.RGB = -13354911, -8233910, -5275295, -8040906, -10270412, -13032160, -13354911
+	Particle.Alpha = 0.2753165, 0.3718355, 0.4018987, 0.3765823, 0.2262658, 0.09018987, 0
+	Particle.Gravity = 10
+	Particle.Orbit = 0
+	Particle.SineFreq = 3
+	Particle.SineForce = 2
+	Particle.Image = 2
+
+Emitter
+
+	Name = VolcanoSparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 297.1429, 204.7619, 141.6667, 83.33334, 41.66666, 22.61904, 0
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 16.55714, 17.26429, 17.26429, 17.26429, 16.55714, 12.78572, 1
+	Particle.Spin = 3.342581
+	Particle.RGB = -532, -3610, -202024, -270915, -732250, -1324388, -8757693
+	Particle.Alpha = 0.4738095, 0.5119048, 0.5404762, 0.5498008, 0.4880952, 0.3523809, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = VolcanoSmoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 152.7421, 151.2653, 148.3117, 141.6661, 125.4212, 101.423, 1
+	Particle.Spin = 1
+	Particle.RGB = -7634045, -5396569, -5198676, -4144960, -4144960, -4144960, -1
+	Particle.Alpha = 0.254945, 0.254945, 0.2571428, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team0Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 236.4286, 109.2857, 75.71429, 36.42857, 16.42857, 3.571433, 0
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 17.26429, 17.26429, 17.26429, 17.26429, 16.55714, 13.49286, 1
+	Particle.Spin = 0
+	Particle.RGB = -3380, -7745, -7002, -19064, -545652, -2328731, -6479840
+	Particle.Alpha = 0.6055777, 0.6095617, 0.5856574, 0.5498008, 0.4928572, 0.3309524, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team0Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 105.4869, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -13689316, -4258018, -4258044, -4258044, -4258044, -4514274, -4971762
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team1Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 257.8571, 196.4286, 135.7143, 83.57143, 40.71429, 17.14286, 3.571433
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 20.09286, 20.8, 20.8, 20.09286, 19.38572, 13.72857, 1.235716
+	Particle.Spin = 0
+	Particle.RGB = -7084033, -8192004, -7218177, -10684930, -6946870, -7603992, -12089160
+	Particle.Alpha = 0.6055777, 0.6095617, 0.5856574, 0.5498008, 0.4809524, 0.305835, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team1Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 113.343, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -14393389, -14393389, -14393389, -14393389, -14393389, -13276197, -11961632
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team2Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 292.1429, 150.7143, 77.14285, 27.14286, 3.571433, 1.42858, 0.7142901
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 21.03572, 21.03572, 21.03572, 20.09286, 17.26429, 12.78572, 1
+	Particle.Spin = 0
+	Particle.RGB = -8323328, -7078144, -7078399, -9634048, -16711936, -9380096, -5833109
+	Particle.Alpha = 0.6055777, 0.6095617, 0.5856574, 0.5498008, 0.4701195, 0.3166667, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team2Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 96.84511, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -10964992, -10764544, -10754560, -11414015, -9380268, -7209380, -6684809
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team3Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 300, 175, 99.99999, 56.42856, 27.85714, 4.999995, 0
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 18.67857, 19.38572, 19.38572, 18.67857, 17.5, 13.96428, 1
+	Particle.Spin = 0
+	Particle.RGB = -4423, -8809, -12385, -338525, -1530033, -4144978, -10526881
+	Particle.Alpha = 0.6055777, 0.6095617, 0.5976191, 0.5761905, 0.497619, 0.3238095, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team3Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 101.5588, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -13163748, -12248050, -11722746, -11722746, -10209508, -8366784, -5998240
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team4Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 260, 155.7143, 91.42857, 42.85714, 12.14286, 6.428576, 2.857143
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 16.79285, 16.32143, 16.08571, 17.02857, 16.08571, 11.60714, 1
+	Particle.Spin = 0
+	Particle.RGB = -2187218, -1005044, -1005312, -1005312, -1531066, -1005312, -3108079
+	Particle.Alpha = 0.6055777, 0.6095617, 0.602381, 0.5642858, 0.5, 0.3047619, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team4Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 111.7718, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -6256863, -1004788, -1660640, -1005312, -17376, -790899, -331338
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team5Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 299.2857, 135.7143, 58.57143, 21.42858, 8.571428, 2.857143, 1.42858
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 14.67143, 14.90714, 15.85, 15.37857, 13.96428, 11.60714, 1
+	Particle.Spin = 0
+	Particle.RGB = -78916, -18283, -16771, -880371, -1530033, -3035748, -9152695
+	Particle.Alpha = 0.6055777, 0.6095617, 0.602381, 0.5714285, 0.497619, 0.3047619, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team5Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 113.343, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -9680098, -5475029, -1288192, -1288191, -1288192, -36580, -670099
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team6Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 300, 95, 49.28572, 18.57144, 7.142866, 2.142853, 0
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 13.49286, 13.25714, 13.02143, 13.02143, 13.02143, 11.37143, 1
+	Particle.Spin = 0
+	Particle.RGB = -6409, -88618, -420220, -1424107, -1936300, -1796727, -8698046
+	Particle.Alpha = 0.6055777, 0.6095617, 0.6095238, 0.5738095, 0.4952381, 0.3238095, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team6Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 101.5588, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -11911327, -9223776, -10092391, -10092391, -10092391, -7968320, -3822118
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = Team7Sparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 307.9137, 20.14388
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 0.5
+	Emit.Count = 1
+	Emit.Speed = 300, 171.4286, 79.28572, 36.42857, 14.28571, 2.857143, 0
+	Emit.Angle = 0.776953
+	Emit.Range = 2
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 12.78572, 11.60714, 11.60714, 11.60714, 11.37143, 9.72143, 1
+	Particle.Spin = 0
+	Particle.RGB = -69124, -76052, -671511, -1073974, -2261579, -3322195, -8111773
+	Particle.Alpha = 0.6055777, 0.6095617, 0.6071429, 0.5642858, 0.4857143, 0.2928572, 0
+	Particle.Gravity = -200
+	Particle.Orbit = 0
+	Particle.SineFreq = 2.63
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = Team7Smoke
+	Emit.Shape = Ring
+	Emit.Offset = 0, 321.223, 17.26619
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 46.96429, 23.86429, 9.014288, 3.828571, 2.414289, 2.414289, 4.535713
+	Emit.Angle = 0.3040251
+	Emit.Range = 38.70967
+	Particle.LifeTime = 7
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 105.8797, 260.646, 86.94554, 205.4599, 101.423, 186.9138
+	Particle.Spin = 1
+	Particle.RGB = -8898453, -5619032, -3264082, -3255871, -2662197, -2136356, -1139736
+	Particle.Alpha = 0, 0.1595547, 0.2282004, 0.2467533, 0.2374768, 0.1799629, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 5
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = HitFlash
+	Emit.Shape = Sphere
+	Emit.Offset = 0, 125, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 50
+	Emit.Count = 2
+	Emit.Speed = 6.482595, 3.976264, 2.566454, 1.469939, 1, 1, 1.313288
+	Emit.Angle = 1.317442
+	Emit.Range = 15
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 16.03798, 29.97943, 41.25792, 53.16298, 66.32121, 82.29905
+	Particle.Spin = 2
+	Particle.RGB = -526, -9116, -287932, -1277890, -9952489, -11720418, -13354911
+	Particle.Alpha = 0.681962, 0.664557, 0.625, 0.5063291, 0.3544304, 0.1898734, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 10
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = HitChunks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 125, 0
+	Emit.Delay = 0.2473118
+	Emit.LifeTime = 0.7526882
+	Emit.Rate = 10
+	Emit.Count = 4
+	Emit.Speed = 142.1599, 96.59863, 66.54762, 49.09864, 38.75851, 31.64966, 24.86394
+	Emit.Angle = 3.141593
+	Emit.Range = 10
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 6.725746, 10.78918, 13.00559, 13.5597, 13.1903, 9.311567
+	Particle.Spin = 5.706022
+	Particle.RGB = -1579, -3630, -3111, -5678, -15732, -27307, -1876218
+	Particle.Alpha = 1, 1, 1, 0.957483, 0.8435374, 0.5714285, 0
+	Particle.Gravity = -20
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = WaterMissSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, -6.474823, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.6989247
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 46.35856, 45.96415, 34.92032, 23.8765, 31.76494, 41.23108, 55.03585
+	Emit.Angle = 0.7938433
+	Emit.Range = 10
+	Particle.LifeTime = 0.6451613
+	Particle.LifeExtra = 0
+	Particle.Size = 56.97211, 65.73705, 55.37849, 50.1992, 37.05179, 18.7251, 0
+	Particle.Spin = 0
+	Particle.RGB = -8143110, -11482639, -8204291, -16726273, -15349014, -15359233, -15234367
+	Particle.Alpha = 1, 0.8486056, 0.7768924, 0.7290837, 0.5418327, 0.3346614, 0
+	Particle.Gravity = -8.064518
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = WaterMissSmallSplashes
+	Emit.Shape = Cone
+	Emit.Offset = 0, 7.553955, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.6989247
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 8.494021, 8.888447, 7.705176, 8.494021, 8.099602, 6.127487, 1
+	Emit.Angle = 3.141593
+	Emit.Range = 10
+	Particle.LifeTime = 1.693548
+	Particle.LifeExtra = 0
+	Particle.Size = 4.323742, 31.6259, 3.374099, 16.66907, 2.424462, 3.374099, 1
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 1, 0.5776892, 0.4342629, 0.3187251, 0.1992032, 0.09163344, 0
+	Particle.Gravity = -3.623188
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = ShipMinorFire
+	Emit.Shape = Cone
+	Emit.Offset = 14.42308, 23.07692, -19.42445
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 15
+	Emit.Count = 2
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0.3546959
+	Emit.Range = 15
+	Particle.LifeTime = 4
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 33.49664, 44.88721, 47.23232, 60.96801, 92.12457, 147.7374
+	Particle.Spin = 0
+	Particle.RGB = -14405323, -13086630, -12296340, -11047045, -10454134, -10320251, -8088666
+	Particle.Alpha = 0, 0.2422062, 0.8463303, 0.352518, 0.1582734, 0.04796165, 0
+	Particle.Gravity = 14.65517
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0.5
+	Particle.Image = 6
+
+Emitter
+
+	Name = ShipMajorFire1
+	Emit.Shape = Cone
+	Emit.Offset = 15, 20, 23.91304
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 20
+	Emit.Count = 2
+	Emit.Speed = 9.152941, 9.541176, 11.09412, 13.22941, 16.3353, 22.15882, 34.38823
+	Emit.Angle = 0
+	Emit.Range = 15
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 17.30588, 26.81765, 29.34118, 25.65294, 10.31765, 1
+	Particle.Spin = 2.566022
+	Particle.RGB = -526, -5462, -17344, -31232, -34261, -9952489, -13289375
+	Particle.Alpha = 0, 0.8207171, 0.7106518, 0.5914149, 0.4642289, 0.2948207, 0.06772906
+	Particle.Gravity = 12
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = ShipMajorSmoke1
+	Emit.Shape = Cone
+	Emit.Offset = 15, 25, 23.91304
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0.3968328
+	Emit.Range = 4
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 39.46043, 39.46043, 39.46043, 32.81295, 11.92086, 2.89928, 1
+	Particle.Spin = 2
+	Particle.RGB = -10010322, -8233910, -6131375, -10068416, -11112580, -11242381, -8088666
+	Particle.Alpha = 0, 0, 0.2661871, 0.5539569, 0.2134293, 0.05995202, 0
+	Particle.Gravity = 12
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipMajorFire2
+	Emit.Shape = Cone
+	Emit.Offset = -18, 20, -20
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 20
+	Emit.Count = 2
+	Emit.Speed = 13.60975, 14.68293, 17.36585, 20.04878, 23.80488, 27.02439, 35.07317
+	Emit.Angle = 0
+	Emit.Range = 15
+	Particle.LifeTime = 2.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 17.30588, 26.81765, 28.95294, 24.29412, 11.48235, 1
+	Particle.Spin = 0.9791398
+	Particle.RGB = -526, -5202, -17344, -34261, -33489, -11720418, -13354911
+	Particle.Alpha = 0, 0.9647697, 0.902439, 0.7588076, 0.5501355, 0.2926829, 0
+	Particle.Gravity = 12
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = ShipMajorSmoke2
+	Emit.Shape = Cone
+	Emit.Offset = -18, 40, -20
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 9
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0.4391474
+	Emit.Range = 4
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 37.79856, 37.79856, 37.56115, 36.84892, 28.06475, 6.697841, 1
+	Particle.Spin = 3.246803
+	Particle.RGB = -8969698, -8233910, -5275295, -9415882, -11112580, -11242381, -8088666
+	Particle.Alpha = 0, 0, 0.2781774, 0.5467626, 0.2254196, 0.08153474, 0
+	Particle.Gravity = 12
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = PlunderedSmoke1
+	Emit.Shape = Cone
+	Emit.Offset = -20.5036, 159.3525, -61.5108
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 11.25498, 12.83267, 16.38247, 23.08765, 30.58167, 38.0757, 46.35856
+	Emit.Angle = 0
+	Emit.Range = 10
+	Particle.LifeTime = 12.66129
+	Particle.LifeExtra = 0
+	Particle.Size = 33.46614, 49.40239, 68.5259, 86.05578, 106.7729, 125.8964, 155.3785
+	Particle.Spin = 0
+	Particle.RGB = -14737633, -12698050, -11711155, -9737365, -8421505, -7303024, -4802890
+	Particle.Alpha = 1, 0.9840637, 0.9003984, 0.7649403, 0.565737, 0.3187251, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = PlunderedSmoke2
+	Emit.Shape = Cone
+	Emit.Offset = -83.09353, 98.20145, -21.58273
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 15.98805, 21.50996, 29.00398, 36.89243, 45.96415, 57.40239, 70.41833
+	Emit.Angle = 0
+	Emit.Range = 10
+	Particle.LifeTime = 11.69355
+	Particle.LifeExtra = 0
+	Particle.Size = 15.1992, 23.90438, 58.58565, 82.64542, 86.58964, 91.71712, 100
+	Particle.Spin = 0
+	Particle.RGB = -14211289, -12961222, -11645362, -10987432, -8421505, -6645094, -4079167
+	Particle.Alpha = 1, 0.9800797, 0.9123506, 0.7410358, 0.5418327, 0.3067729, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = PlunderedFire1
+	Emit.Shape = Box
+	Emit.Offset = -15.10791, 150, -60.43166
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 16.38247, 21.90438, 28.21514, 31.76494, 36.10358, 40.04781, 44.38646
+	Emit.Angle = 0
+	Emit.Range = 14.90683
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 41.58249, 49.8008, 44.62151, 31.72542, 16.16162, 0
+	Particle.Spin = 5.976129
+	Particle.RGB = -6486, -14727, -224701, -1277890, -5420752, -10205133, -10338509
+	Particle.Alpha = 0.8804781, 0.9747475, 0.979798, 0.9442231, 0.8366534, 0.5258964, 0
+	Particle.Gravity = 7.763977
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = PlunderedSmoke3
+	Emit.Shape = Cone
+	Emit.Offset = 89.56834, 92.80576, -31.29496
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 12.43824, 17.56574, 22.69322, 28.60956, 34.13147, 40.04781, 47.54184
+	Emit.Angle = 0
+	Emit.Range = 10
+	Particle.LifeTime = 15
+	Particle.LifeExtra = 0
+	Particle.Size = 21.11554, 32.27092, 66.86852, 88.56175, 90.92829, 93.29482, 100
+	Particle.Spin = 0
+	Particle.RGB = -15329770, -13619152, -12566464, -9539986, -8618884, -7500403, -4276546
+	Particle.Alpha = 1, 0.9840637, 0.936255, 0.8446215, 0.6693227, 0.4143426, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = TownDeathBoom
+	Emit.Shape = Cone
+	Emit.Offset = -30.21583, 150, -49.64029
+	Emit.Delay = 0
+	Emit.LifeTime = 2
+	Emit.Rate = 15
+	Emit.Count = 4
+	Emit.Speed = 157.326, 156.0197, 148.1816, 131.1991, 105.5077, 67.62363, 1
+	Emit.Angle = 1.874822
+	Emit.Range = 10
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 24.17943, 23.09628, 12.26477, 18.33042, 7.282274, 14.21444, 1
+	Particle.Spin = 0.9868572
+	Particle.RGB = -6215, -339558, -806024, -1210809, -1288433, -2664156, -5030131
+	Particle.Alpha = 1, 0.9978118, 0.9737418, 0.9496717, 0.8840263, 0.8008753, 0.4420131
+	Particle.Gravity = -38.17204
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = TownDeathSparks
+	Emit.Shape = Sphere
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 3.387097
+	Emit.Rate = 6.322581
+	Emit.Count = 1
+	Emit.Speed = 37.28685, 43.59761, 51.48606, 61.34661, 73.96812, 87.37849, 100
+	Emit.Angle = 0
+	Emit.Range = 10
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 39.44223, 25.89641, 11.95219, 3.187251, 0, 0, 0
+	Particle.Spin = 0
+	Particle.RGB = -1087999, -2330868, -1068998, -1589708, -1653681, -1132992, -1195931
+	Particle.Alpha = 1, 0.629482, 0.4462152, 0.3346614, 0.2390438, 0.1115538, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = TownDeathSmoke
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 1.344086
+	Emit.LifeTime = 3.387097
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 31.37052, 34.92032, 38.0757, 40.83665, 43.99203, 47.54184, 52.66932
+	Emit.Angle = 0
+	Emit.Range = 10
+	Particle.LifeTime = 6.935484
+	Particle.LifeExtra = 0
+	Particle.Size = 325.0996, 329.8805, 350.5976, 371.3147, 390.4382, 400, 400
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 0.2589641, 0.4581673, 0.5816733, 0.5577689, 0.4780877, 0.314741
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = BombBubbles1
+	Emit.Shape = Cone
+	Emit.Offset = 0, 10, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 2
+	Emit.Rate = 11.05882
+	Emit.Count = 3
+	Emit.Speed = 24.9501, 15.76846, 8.183634, 3.393215, 1.397204, 0, 0
+	Emit.Angle = 0
+	Emit.Range = 50
+	Particle.LifeTime = 0.6
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 64.33991, 125.9484, 79.51442, 28.86227, 43.68264, 25.7006
+	Particle.Spin = 0
+	Particle.RGB = -6366724, -4397314, -2955009, -1245441, -4396546, -6837253, -13068804
+	Particle.Alpha = 0.8622755, 0.8602794, 0.8376328, 0.7647951, 0.6054628, 0.3490137, 0
+	Particle.Gravity = -3.488369
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 1
+	Particle.Image = 0
+
+Emitter
+
+	Name = Ring2
+	Emit.Shape = Ring
+	Emit.Offset = 0, -126.259, 0
+	Emit.Delay = 3.655914
+	Emit.LifeTime = 4.032258
+	Emit.Rate = 86.16129
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 1.500672
+	Emit.Range = 95.77574
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 178.3474, 247.0239, 250, 234.1275, 188.494, 1
+	Particle.Spin = 0
+	Particle.RGB = -9868951, -7829368, -6447715, -5592406, -4144960, -3618616, -2960686
+	Particle.Alpha = 0, 1, 1, 1, 1, 1, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = BombBigSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, 5, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1.9
+	Emit.Rate = 10
+	Emit.Count = 10
+	Emit.Speed = 456.8765, 340.8291, 239.9684, 149.3513, 82.37341, 31.15505, 1
+	Emit.Angle = 0.04464796
+	Emit.Range = 120
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 160.3706, 278.738, 362.2914, 420.3147, 471.3752, 500
+	Particle.Spin = 0
+	Particle.RGB = -8071169, -4990977, -1246209, -2230017, -4465153, -3870209, -2954753
+	Particle.Alpha = 0, 0.6464339, 0.7354497, 0.670194, 0.313933, 0.08112878, 0
+	Particle.Gravity = -150
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 7
+
+Emitter
+
+	Name = ShipDeathBubbles
+	Emit.Shape = Cone
+	Emit.Offset = 0, -6.474823, 0
+	Emit.Delay = 1.5
+	Emit.LifeTime = 1
+	Emit.Rate = 10.58064
+	Emit.Count = 1
+	Emit.Speed = 46.35856, 45.96415, 34.92032, 23.8765, 31.76494, 41.23108, 55.03585
+	Emit.Angle = 0.7938433
+	Emit.Range = 10
+	Particle.LifeTime = 0.6451613
+	Particle.LifeExtra = 0
+	Particle.Size = 140.048, 178.8969, 149.1607, 126.6187, 105.036, 85.85133, 67.6259
+	Particle.Spin = 0
+	Particle.RGB = -8143110, -11482639, -8204291, -16726273, -15349014, -15359233, -15234367
+	Particle.Alpha = 1, 0.8486056, 0.7768924, 0.7290837, 0.5418327, 0.3346614, 0
+	Particle.Gravity = -8.064518
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipDeathExplosion
+	Emit.Shape = Cone
+	Emit.Offset = 0, 73.38129, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.6451613
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 80.27888, 71.60159, 64.89641, 51.88048, 32.9482, 11.25498, 1
+	Emit.Angle = 0
+	Emit.Range = 6.989247
+	Particle.LifeTime = 3.064516
+	Particle.LifeExtra = 0
+	Particle.Size = 157.7689, 176.8924, 185.6574, 178.4861, 135.4582, 74.9004, 13.54581
+	Particle.Spin = 0
+	Particle.RGB = -12764626, -11646659, -10858431, -10066330, -7829368, -7105645, -6118750
+	Particle.Alpha = 1, 0.7410358, 0.5179282, 0.3505976, 0.2151394, 0.09163344, 0
+	Particle.Gravity = 13.97849
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = ShipFullSpeedWake
+	Emit.Shape = Cone
+	Emit.Offset = 0, 5.952376, 100
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 2
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 18.54839
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 55.85938, 37.69531, 24.60938, 16.60156, 10.54688, 4.492188, 0
+	Particle.Spin = 0
+	Particle.RGB = -15498017, -15412806, -10519046, -12482835, -15960328, -14586993, -16756333
+	Particle.Alpha = 0, 0.2734375, 0.4277344, 0.4277344, 0.3417969, 0.1476408, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipFullSpeedTail
+	Emit.Shape = Cone
+	Emit.Offset = 0, -4.316544, 71.22302
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 25
+	Emit.Count = 2
+	Emit.Speed = 2.972109, 2.972109, 2.972109, 2.972109, 2.972109, 2.972109, 2.972109
+	Emit.Angle = 0
+	Emit.Range = 32.44048
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 15.49278, 7.123712, 19.57164, 2.428864, 12.63505, 1
+	Particle.Spin = 0
+	Particle.RGB = -10574849, -7412498, -4197127, -8355585, -6896395, -13203221, -15829775
+	Particle.Alpha = 0.5447154, 0.8922764, 0.8028455, 0.7032521, 0.5691057, 0.3272358, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = ShipFullSpeedSmoke1
+	Emit.Shape = Cone
+	Emit.Offset = -25.5, 50, 110
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 25
+	Emit.Count = 2
+	Emit.Speed = 35.47785, 18.04485, 7.613778, 3.893528, 1.413361, 1.413361, 1.413361
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 0.75
+	Particle.LifeExtra = 0
+	Particle.Size = 48.69343, 28.09854, 17.90244, 11.86586, 7.237805, 3.81707, 1
+	Particle.Spin = 6.28
+	Particle.RGB = -46820, -2262754, -32768, -2905218, -3232905, -1973791, -5789785
+	Particle.Alpha = 0, 1, 0.9681275, 0.8844621, 0.7290837, 0.4621514, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 1
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipFullSpeedSmoke2
+	Emit.Shape = Cone
+	Emit.Offset = 25.5, 50, 110
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 25
+	Emit.Count = 2
+	Emit.Speed = 35.51566, 17.5, 8.646339, 3.615851, 2.207316, 1.201219, 1
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 0.75
+	Particle.LifeExtra = 0
+	Particle.Size = 48.69343, 28.09854, 18.10366, 11.86586, 7.841463, 4.01829, 1
+	Particle.Spin = 6.28
+	Particle.RGB = -49152, -2262754, -32768, -2905218, -3232905, -1516086, -5789785
+	Particle.Alpha = 0, 1, 0.9681275, 0.8844621, 0.7290837, 0.4621514, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 1
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipWakeBubbles
+	Emit.Shape = Box
+	Emit.Offset = 0, 5, 95
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 20
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 55.27831, 39.15547, 25.14395, 15.54703, 8.829176, 3.071016, 0
+	Particle.Spin = 0
+	Particle.RGB = -15498017, -15412806, -10519046, -12482835, -15960328, -14586993, -16756333
+	Particle.Alpha = 0, 0.2786561, 0.4328063, 0.4387352, 0.3399209, 0.1209239, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipRepairEmitter
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 2
+	Emit.Speed = -100, -85.63556, -56.23333, -29.52444, -13.36445, -4.162224, 0.5511169
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -16711872, -16711872, -16711872, -16711872, -16711872, -16711872, -16711872
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter0
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -88.32889, -70.59778, -43.21555, -20.77111, -5.059998, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -845024, -1373658, -389110, -317148, -317148, -2148039, -2544879
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter1
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -90.57333, -75.98444, -45.23555, -18.52666, -5.508888, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -14393389, -13473316, -13274369, -12552705, -13143041, -13276197, -11961632
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter2
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -90.79778, -76.88223, -54.66222, -23.46444, -6.631111, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -9718780, -7672571, -7870460, -6751471, -8794110, -8728062, -9718014
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter3
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -86.08444, -64.53778, -30.42222, -12.91556, -4.162224, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -6989515, -6402516, -5486065, -5744090, -5809362, -7582157, -4952752
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter4
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -89.22666, -72.84222, -34.01334, -14.26222, -4.835556, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -15042, -405434, -469426, -14266, -80577, -16856, -19433
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter5
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -87.65556, -69.7, -43.88889, -17.40445, -4.611115, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -100571, -101343, -31428, -99024, -38641, -32717, -35808
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter6
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -87.88, -72.16889, -43.66445, -20.32223, -6.406662, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -5305857, -5173249, -5239297, -5372161, -5372161, -5766919, -5570307
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipRepairEmitter7
+	Emit.Shape = Ring
+	Emit.Offset = 0, 250, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = -100, -91.69556, -79.8, -60.49778, -23.01556, -5.059998, 1
+	Emit.Angle = 2.451327
+	Emit.Range = 90
+	Particle.LifeTime = 3.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 22.63056, 18.37524, 13.9265, 9.090906, 4.448742, 0
+	Particle.Spin = 1
+	Particle.RGB = -3264082, -3264063, -2737462, -2602547, -2276655, -2336039, -2078763
+	Particle.Alpha = 0, 0.9914237, 0.9828473, 0.9125214, 0.7238422, 0.4271012, 0
+	Particle.Gravity = -5
+	Particle.Orbit = 3
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipUpgradePuff
+	Emit.Shape = Cone
+	Emit.Offset = 0, 30, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.4
+	Emit.Rate = 20
+	Emit.Count = 5
+	Emit.Speed = 120, 120, 120, 120, 120, 120, 120
+	Emit.Angle = 0
+	Emit.Range = 60
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 155.2063, 154.0275, 151.6699, 145.776, 122.9862, 68.36935, 0
+	Particle.Spin = 5
+	Particle.RGB = -14848, -4751, -17086, -10963, -24760, -420608, -24817
+	Particle.Alpha = 0, 0.1559322, 0.2322034, 0.2525424, 0.2338983, 0.1694915, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = TUpgradePuff
+	Emit.Shape = Cone
+	Emit.Offset = 0, 30, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.4
+	Emit.Rate = 20
+	Emit.Count = 5
+	Emit.Speed = 120, 120, 120, 120, 120, 120, 120
+	Emit.Angle = 0
+	Emit.Range = 60
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 155.2063, 154.0275, 151.6699, 145.776, 122.9862, 68.36935, 0
+	Particle.Spin = 5
+	Particle.RGB = -14848, -4751, -17086, -10963, -24760, -420608, -24817
+	Particle.Alpha = 0, 0.1440678, 0.2135593, 0.238983, 0.2186441, 0.140678, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipHitFlash
+	Emit.Shape = Sphere
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 50
+	Emit.Count = 2
+	Emit.Speed = 6.482595, 3.976264, 2.566454, 1.469939, 1, 1, 1.313288
+	Emit.Angle = 1.317442
+	Emit.Range = 20
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 16.03798, 29.97943, 41.25792, 53.16298, 66.32121, 82.29905
+	Particle.Spin = 2
+	Particle.RGB = -526, -9116, -287932, -1277890, -9952489, -11720418, -13354911
+	Particle.Alpha = 0.681962, 0.664557, 0.5738963, 0.2591171, 0.08829176, 0.01535511, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 10
+	Particle.SineForce = 1
+	Particle.Image = 2
+
+Emitter
+
+	Name = ShipHitBits
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0.5
+	Emit.LifeTime = 0.7526882
+	Emit.Rate = 10
+	Emit.Count = 5
+	Emit.Speed = 142.1599, 96.59863, 66.54762, 49.09864, 38.75851, 31.64966, 24.86394
+	Emit.Angle = 3.141593
+	Emit.Range = 10
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 4.105882, 8.570591, 12.25882, 14.00588, 14.39412, 14.00588, 11.28824
+	Particle.Spin = 5.706022
+	Particle.RGB = -1579, -3630, -3111, -5678, -15732, -27307, -1876218
+	Particle.Alpha = 1, 1, 1, 0.957483, 0.8435374, 0.5714285, 0
+	Particle.Gravity = -20
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = ShipHitSmoke
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.8
+	Emit.Rate = 20
+	Emit.Count = 3
+	Emit.Speed = 74.81645, 58.07595, 48.17722, 38.27848, 29.39873, 22.70253, 19.35443
+	Emit.Angle = 0.25
+	Emit.Range = 15
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 20.19194, 35.20345, 42.42418, 40.90403, 19.62188, 1
+	Particle.Spin = 0
+	Particle.RGB = -13354911, -8233910, -5275295, -8040906, -10270412, -13032160, -13354911
+	Particle.Alpha = 0, 0.04798466, 0.08637238, 0.08829176, 0.06909788, 0.02303261, 0
+	Particle.Gravity = 10
+	Particle.Orbit = 0
+	Particle.SineFreq = 3
+	Particle.SineForce = 2
+	Particle.Image = 2
+
+Emitter
+
+	Name = TrailEmitter
+	Emit.Shape = Sphere
+	Emit.Offset = 0, 8.633102, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 30
+	Emit.Count = 3
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 4
+	Particle.LifeTime = 0.6
+	Particle.LifeExtra = 0
+	Particle.Size = 21.78244, 25.29072, 20.39175, 15.28866, 10.38969, 5.898971, 1
+	Particle.Spin = 0.628
+	Particle.RGB = -16777216, -92616, -77203, -656213, -5190687, -1, -1
+	Particle.Alpha = 0.9938144, 0.9351145, 0.769084, 0.3958763, 0.1896907, 0.06597936, 0.008247435
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0.4
+	Particle.Image = 6
+
+Emitter
+
+	Name = Campfire
+	Emit.Shape = Cone
+	Emit.Offset = 0, 22.66188, 59.35251
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 7
+	Emit.Count = 2
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0.2533543
+	Emit.Range = 6
+	Particle.LifeTime = 2.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 12.4283, 18.54684, 10.51625, 5.353731, 2.294457, 0
+	Particle.Spin = 3
+	Particle.RGB = -8549, -19618, -287932, -32768, -2532570, -6912142, -9809084
+	Particle.Alpha = 1, 1, 0.9664268, 0.8968825, 0.7338129, 0.4388489, 0
+	Particle.Gravity = 10
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = LandMissPuff
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.4301075
+	Emit.Rate = 1.673469
+	Emit.Count = 3
+	Emit.Speed = 5.407534, 5.407534, 5.407534, 5.376712, 5.315069, 5.315069, 5.315069
+	Emit.Angle = 3.141593
+	Emit.Range = 10
+	Particle.LifeTime = 1.532258
+	Particle.LifeExtra = 0
+	Particle.Size = 53.55137, 50.16096, 51.09163, 43.99203, 45.1753, 36.89243, 23.8765
+	Particle.Spin = 0
+	Particle.RGB = -11645629, -10264490, -9147035, -6844796, -5133410, -5593705, -4211792
+	Particle.Alpha = 0, 0.4246575, 0.7636986, 0.7649403, 0.561753, 0.310757, 0
+	Particle.Gravity = 2.150536
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = LandMissSmoke
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0.4301075
+	Emit.LifeTime = 1.088435
+	Emit.Rate = 14.30645
+	Emit.Count = 1
+	Emit.Speed = 29.79283, 23.8765, 14.01593, 9.677291, 10.86055, 12.43824, 18.35458
+	Emit.Angle = 0
+	Emit.Range = 10
+	Particle.LifeTime = 1.935484
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 24.7012, 30.27888, 41.83267, 55.37849, 72.90836, 89.24303
+	Particle.Spin = 0
+	Particle.RGB = -10332604, -10068918, -8292767, -6909565, -5660520, -5197648, -5066062
+	Particle.Alpha = 1, 1, 0.9482071, 0.8406374, 0.6414343, 0.3864542, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = MinorSmoke1
+	Emit.Shape = Ring
+	Emit.Offset = -24.82, 150, -61.51
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 5
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 12
+	Emit.Range = 3
+	Particle.LifeTime = 12
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 32.39925, 24.45709, 37.5709, 35.35448, 50.3153, 52.90112
+	Particle.Spin = 0.5831429
+	Particle.RGB = -15263706, -13553865, -11580866, -9343141, -7895443, -6316408, -5526877
+	Particle.Alpha = 1, 0.7406716, 0.4589552, 0.2462686, 0.119403, 0.0597015, 0
+	Particle.Gravity = 3
+	Particle.Orbit = 0
+	Particle.SineFreq = 4
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = MinorSmoke2
+	Emit.Shape = Ring
+	Emit.Offset = 95, 150, -19.42
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 4
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 12
+	Emit.Range = 3
+	Particle.LifeTime = 12
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 43.06122, 38.46939, 50.40816, 45.44898, 58.67347, 61.97959
+	Particle.Spin = 0.9420001
+	Particle.RGB = -15000539, -12698050, -11447996, -9013924, -7500171, -5988210, -4539724
+	Particle.Alpha = 1, 0.6613545, 0.4183267, 0.25, 0.1455224, 0.07835823, 0
+	Particle.Gravity = 3
+	Particle.Orbit = 0
+	Particle.SineFreq = 4
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = ModerateFire
+	Emit.Shape = Box
+	Emit.Offset = 0, 34.53236, 32.3741
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 16.96774
+	Emit.Count = 1
+	Emit.Speed = 15.59362, 7.310757, 4.155378, 6.916332, 3.760953, 5.338643, 8.888447
+	Emit.Angle = 0
+	Emit.Range = 18.27957
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 31.0757, 29.48207, 20.71713, 11.55378, 5.577689, 0.3984034, 0
+	Particle.Spin = 3.477635
+	Particle.RGB = -2139904, -1022206, -224987, -221365, -212910, -141485, -135529
+	Particle.Alpha = 1, 1, 0.9561753, 0.8764941, 0.6573705, 0.3625498, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = ModerateSmoke1
+	Emit.Shape = Cone
+	Emit.Offset = -5.21582, 149.6403, -35.43166
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 32.15936, 19.93227, 13.62151, 9.282866, 6.916332, 4.944223, 1
+	Emit.Angle = 0
+	Emit.Range = 0
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 56.61354, 46.75299, 53.06375, 61.34661, 73.96812, 84.22311, 96.41434
+	Particle.Spin = 0
+	Particle.RGB = -14737633, -13421773, -12171706, -10066330, -8750470, -7039852, -5789785
+	Particle.Alpha = 1, 0.9920319, 0.936255, 0.8207171, 0.5896415, 0.310757, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ModerateSmoke2
+	Emit.Shape = Cone
+	Emit.Offset = 86.33093, 72.30217, -20.5036
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 32.55379, 23.08765, 23.08765, 15.59362, 20.72112, 17.56574, 12.83267
+	Emit.Angle = 0
+	Emit.Range = 0
+	Particle.LifeTime = 5.483871
+	Particle.LifeExtra = 0
+	Particle.Size = 64.50199, 57.00797, 61.34661, 67.65737, 74.75697, 81.85658, 100
+	Particle.Spin = 0
+	Particle.RGB = -14671840, -12698050, -11908534, -9868951, -8224126, -5789785, -4210753
+	Particle.Alpha = 1, 0.6613545, 0.4183267, 0.3625498, 0.3505976, 0.3466135, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = ModerateSmoke3
+	Emit.Shape = Cone
+	Emit.Offset = 0, 35.61151, 33.45325
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 19.53785, 6.521913, 10.86055, 4.155378, 9.677291, 12.04383, 40.04781
+	Emit.Angle = 0
+	Emit.Range = 2.956989
+	Particle.LifeTime = 11.04839
+	Particle.LifeExtra = 0
+	Particle.Size = 30.9761, 42.41434, 55.03585, 69.62948, 83.03984, 94.82072, 100
+	Particle.Spin = 0
+	Particle.RGB = -13816531, -11382190, -10197916, -8026747, -5789785, -4473925, -3552823
+	Particle.Alpha = 0.2350597, 0.7410358, 0.8286853, 0.812749, 0.6494024, 0.3665339, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = MajorFire1
+	Emit.Shape = Box
+	Emit.Offset = 5.335968, 13.63637, 11.26483
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 14
+	Emit.Count = 1
+	Emit.Speed = 30.60053, 7.310757, 4.155378, 6.916332, 3.760953, 5.338643, 8.888447
+	Emit.Angle = 0
+	Emit.Range = 20.49689
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 57.06897, 47.58621, 33.10345, 18.96552, 7.068968, 0
+	Particle.Spin = 3.477635
+	Particle.RGB = -5422, -9116, -287932, -1277890, -5420752, -10205133, -10338509
+	Particle.Alpha = 0.9003984, 0.9003984, 0.8685259, 0.7888446, 0.6573705, 0.3625498, 0
+	Particle.Gravity = 10.86956
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = MajorFire2
+	Emit.Shape = Box
+	Emit.Offset = 94.96402, 101.4389, -19.42445
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 14
+	Emit.Count = 1
+	Emit.Speed = 15.59362, 7.310757, 4.155378, 6.916332, 3.760953, 5.338643, 8.888447
+	Emit.Angle = 0
+	Emit.Range = 18.27957
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 29.48207, 20.71713, 11.55378, 5.577689, 0.3984034, 0
+	Particle.Spin = 3.477635
+	Particle.RGB = -3890, -24502, -287932, -1277890, -5486805, -8829909, -10469336
+	Particle.Alpha = 1, 1, 0.9561753, 0.8764941, 0.6573705, 0.3625498, 0
+	Particle.Gravity = 2.795029
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = MajorFire3
+	Emit.Shape = Box
+	Emit.Offset = -24.82014, 150, -61.5108
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 14
+	Emit.Count = 1
+	Emit.Speed = 19.48127, 7.310757, 4.155378, 6.916332, 3.760953, 5.338643, 8.888447
+	Emit.Angle = 0
+	Emit.Range = 27.95699
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 2.390438, 33.86454, 39.04383, 22.70916, 9.960156, 4.382467, 0
+	Particle.Spin = 3.477635
+	Particle.RGB = -6460, -9116, -287932, -1277890, -9485767, -10601933, -13944510
+	Particle.Alpha = 0.8685259, 0.87251, 0.8247012, 0.7171315, 0.6573705, 0.3625498, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = MajorSmoke1
+	Emit.Shape = Cone
+	Emit.Offset = 1.079147, 47.48203, 29.13669
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 6.854839
+	Emit.Count = 1
+	Emit.Speed = 32.15936, 19.93227, 13.62151, 9.282866, 6.916332, 4.944223, 1
+	Emit.Angle = 0.2026834
+	Emit.Range = 0
+	Particle.LifeTime = 6.370968
+	Particle.LifeExtra = 0
+	Particle.Size = 34.92032, 40.04781, 46.75299, 55.03585, 61.74103, 70.41833, 76.33466
+	Particle.Spin = 0
+	Particle.RGB = -14737633, -13421773, -12171706, -10066330, -8750470, -7039852, -5789785
+	Particle.Alpha = 0, 0.9920319, 0.936255, 0.8207171, 0.5896415, 0.310757, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = MajorSmoke2
+	Emit.Shape = Cone
+	Emit.Offset = 86.33093, 72.30217, -20.5036
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 6.854839
+	Emit.Count = 1
+	Emit.Speed = 32.55379, 23.08765, 23.08765, 15.59362, 20.72112, 17.56574, 12.83267
+	Emit.Angle = 0
+	Emit.Range = 0
+	Particle.LifeTime = 5.483871
+	Particle.LifeExtra = 0
+	Particle.Size = 24.66534, 38.86454, 48.7251, 67.65737, 74.75697, 81.85658, 100
+	Particle.Spin = 0
+	Particle.RGB = -14671840, -12698050, -11908534, -9868951, -8224126, -5789785, -4210753
+	Particle.Alpha = 0, 0.6613545, 0.4183267, 0.3625498, 0.3505976, 0.3466135, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = MajorFireSmoke3
+	Emit.Shape = Ring
+	Emit.Offset = -24.82, 181.9648, -61.51
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 12
+	Emit.Range = 5
+	Particle.LifeTime = 12
+	Particle.LifeExtra = 0
+	Particle.Size = 30.11765, 50.89348, 34.83942, 48.68998, 38.30207, 55.77266, 59.0779
+	Particle.Spin = 0.5831429
+	Particle.RGB = -15263706, -13553865, -11580866, -9343141, -7895443, -6316408, -5526877
+	Particle.Alpha = 0, 0.08348793, 0.2949907, 0.2040817, 0.119403, 0.0597015, 0
+	Particle.Gravity = 3
+	Particle.Orbit = 0
+	Particle.SineFreq = 4
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = GhostShipFog
+	Emit.Shape = Ring
+	Emit.Offset = 0, 35, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 30
+	Emit.Count = 1
+	Emit.Speed = 100, 42.50307, 29.14111, 19.82822, 13.7546, 7.883436, 2.41718
+	Emit.Angle = 0
+	Emit.Range = 60
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 63.26381, 147.0961, 173.5481, 143.0266, 130.818, 142.2127, 200
+	Particle.Spin = 0.05
+	Particle.RGB = -16318720, -12517563, -16711808, -16711872, -16711808, -16711872, -16711808
+	Particle.Alpha = 0, 0.386503, 0.5051125, 0.5541922, 0.5071574, 0.3701432, 0
+	Particle.Gravity = 100
+	Particle.Orbit = 1
+	Particle.SineFreq = 5.913978
+	Particle.SineForce = 0.5806451
+	Particle.Image = 6
+
+Emitter
+
+	Name = GhostShipOffSparks
+	Emit.Shape = Ring
+	Emit.Offset = 0, 35, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5
+	Emit.Rate = 10
+	Emit.Count = 10
+	Emit.Speed = 254.452, 254.452, 246.2761, 229.9243, 180.8691, 99.11047, 1
+	Emit.Angle = 0
+	Emit.Range = 55
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 154.7714, 151.3543, 143.9505, 131.9905, 112.6267, 70.4819, 1
+	Particle.Spin = 6.28
+	Particle.RGB = -4784256, -9634048, -16711879, -16711872, -16711808, -16711808, -16711872
+	Particle.Alpha = 0, 0.1142857, 0.247619, 0.1161905, 0.03809524, 0.005714297, 0
+	Particle.Gravity = 50
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = VillageDeathBoom
+	Emit.Shape = Cone
+	Emit.Offset = 0, 20, 0
+	Emit.Delay = 0.5645161
+	Emit.LifeTime = 1.021505
+	Emit.Rate = 100
+	Emit.Count = 1
+	Emit.Speed = 39.15538, 40.25498, 42.45419, 42.45419, 47.95219, 47.21912, 45.91449
+	Emit.Angle = 0.5235988
+	Emit.Range = 75
+	Particle.LifeTime = 1.854839
+	Particle.LifeExtra = 0.8064517
+	Particle.Size = 70.25278, 85.83466, 99.06995, 111.3879, 123.469, 137.4452, 150
+	Particle.Spin = 4
+	Particle.RGB = -526, -9116, -287932, -1277890, -11258580, -11720418, -10706869
+	Particle.Alpha = 0.004769504, 0.5278219, 0.6406995, 0.6375198, 0.4976153, 0.2527822, 0
+	Particle.Gravity = 3.763443
+	Particle.Orbit = 0
+	Particle.SineFreq = 4.247312
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = WhirlEmit
+	Emit.Shape = Ring
+	Emit.Offset = 0, 3.20665, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 23
+	Emit.Rate = 50
+	Emit.Count = 2
+	Emit.Speed = 35.94041, 18.99442, 10.24209, 4.283052, 1.489758, 1.117319, 0
+	Emit.Angle = 0
+	Emit.Range = 100
+	Particle.LifeTime = 5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 52.98883, 70.13408, 80.27374, 89.49162, 95.75978, 97.78771
+	Particle.Spin = 1
+	Particle.RGB = -2493697, -5575425, -16744193, -16748310, -16750900, -8197633, -721409
+	Particle.Alpha = 0.0689013, 0.1359404, 0.1173185, 0.06145251, 0.03351957, 0.01303536, 0
+	Particle.Gravity = -4.103344
+	Particle.Orbit = 2.990881
+	Particle.SineFreq = 4.62963
+	Particle.SineForce = 0.1388889
+	Particle.Image = 6
+
+Emitter
+
+	Name = CrateSpawnBubbles
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 3.5
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 50
+	Particle.LifeTime = 4
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 14.3913, 1, 14.15217, 1, 6.739129, 1
+	Particle.Spin = 3.275054
+	Particle.RGB = -15498017, -11428131, -10519046, -12482835, -11625478, -15490836, -16749887
+	Particle.Alpha = 0.7487923, 0.7536232, 0.6956522, 0.589372, 0.4227053, 0.2028986, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = CrateSpawnSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 10
+	Emit.Count = 5
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0.3187123
+	Emit.Range = 45
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 34.95652, 7.695652, 18.45652, 6.26087, 18.21739, 5.304347
+	Particle.Spin = 0
+	Particle.RGB = -6042374, -8604173, -7558668, -7552769, -5386248, -8339715, -5581313
+	Particle.Alpha = 0.5193237, 0.5338165, 0.5120773, 0.4661836, 0.3816425, 0.2294686, 0
+	Particle.Gravity = 0.005797102
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = WPShipSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5797101
+	Emit.Rate = 20
+	Emit.Count = 2
+	Emit.Speed = 193.3189, 188.5468, 178.5252, 167.0719, 147.0288, 119.3501, 58.26619
+	Emit.Angle = 1.155528
+	Emit.Range = 30
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 56.59473, 96.40289, 119.4245, 142.9257, 159.2326, 168.3453
+	Particle.Spin = 0
+	Particle.RGB = -11425537, -7813889, -6559745, -6431233, -7812353, -10105361, -8214529
+	Particle.Alpha = 0.6142035, 0.6199616, 0.6142035, 0.5796545, 0.487524, 0.293666, 0
+	Particle.Gravity = -75
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = CardParticles
+	Emit.Shape = Cone
+	Emit.Offset = -50, 200, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 21.87609
+	Emit.Count = 3
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 0
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 0, 0, 0, 0, 0, 0
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6466431, 0.3215548, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 3
+
+Emitter
+
+	Name = WoodParticles
+	Emit.Shape = Cone
+	Emit.Offset = -60, 200, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 0
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 110, 110, 110, 110, 110, 110, 110
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6696113, 0.3162544, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 8
+
+Emitter
+
+	Name = WoodSwirl
+	Emit.Shape = Ring
+	Emit.Offset = 0, 101.4389, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 2.043011
+	Emit.Rate = 17.5
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 100
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 47.41036, 42.62948, 39.04383, 33.06773, 25.49801, 21.51394, 9.561753
+	Particle.Spin = 4.095653
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 0.5219123, 1, 1, 1, 0.7689243, 0
+	Particle.Gravity = -6.989246
+	Particle.Orbit = 0.9731183
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 8
+
+Emitter
+
+	Name = GoldParticles
+	Emit.Shape = Cone
+	Emit.Offset = -60, 200, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 100, 100, 100, 100, 100, 100, 100
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6431096, 0.3091873, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 12
+
+Emitter
+
+	Name = GoldSwirl
+	Emit.Shape = Ring
+	Emit.Offset = 0, 101.4389, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 2.043011
+	Emit.Rate = 17.5
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 100
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 47.41036, 42.62948, 39.04383, 33.06773, 25.49801, 21.51394, 9.561753
+	Particle.Spin = 4.129783
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 0.5219123, 1, 1, 1, 0.7689243, 0
+	Particle.Gravity = -6.989246
+	Particle.Orbit = 0.9731183
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 9
+
+Emitter
+
+	Name = RumParticles
+	Emit.Shape = Cone
+	Emit.Offset = -60, 200, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 90, 90, 90, 90, 90, 90, 90
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6749116, 0.3162544, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 10
+
+Emitter
+
+	Name = RumSwirl
+	Emit.Shape = Ring
+	Emit.Offset = 0, 101.4389, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 2.043011
+	Emit.Rate = 17.5
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 100
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 47.41036, 42.62948, 39.04383, 33.06773, 25.49801, 21.51394, 9.561753
+	Particle.Spin = 4.095653
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 0.5219123, 1, 1, 1, 0.7689243, 0
+	Particle.Gravity = -6.989246
+	Particle.Orbit = 0.9731183
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 10
+
+Emitter
+
+	Name = VillageDamage
+	Emit.Shape = Cone
+	Emit.Offset = 0, 30, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 20
+	Emit.Count = 3
+	Emit.Speed = 48.35088, 48.02807, 48.02807, 48.02807, 48.02807, 48.02807, 48.02807
+	Emit.Angle = 1.256637
+	Emit.Range = 30
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 33.17997, 96.5588, 48.87751, 62.80907, 26.31229, 9.044991, 1
+	Particle.Spin = 2
+	Particle.RGB = -526, -9116, -287932, -1277890, -9952489, -11720418, -13354911
+	Particle.Alpha = 0.9208754, 0.9105263, 0.8491228, 0.6270872, 0.1595547, 0.02597404, 0
+	Particle.Gravity = 50
+	Particle.Orbit = 0
+	Particle.SineFreq = 0.3
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = MushroomCloud
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 2.5
+	Emit.LifeTime = 10
+	Emit.Rate = 22.29032
+	Emit.Count = 1
+	Emit.Speed = 100, 84.61753, 87.77291, 75.1514, 57.79681, 33.73705, 1
+	Emit.Angle = 0.7093919
+	Emit.Range = 16.39785
+	Particle.LifeTime = 5.483871
+	Particle.LifeExtra = 0
+	Particle.Size = 500, 249.004, 75.69721, 101.5936, 314.741, 442.231, 0
+	Particle.Spin = 0
+	Particle.RGB = -3552823, -4605511, -5329234, -7960954, -8816263, -11908534, -15461356
+	Particle.Alpha = 0, 0.5179282, 0.8247012, 1, 0.8247012, 0.5219123, 0
+	Particle.Gravity = -6.451614
+	Particle.Orbit = 0
+	Particle.SineFreq = 0.9677419
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = VillageHitChunks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 73.1884, 0
+	Emit.Delay = 0.2473118
+	Emit.LifeTime = 0.7526882
+	Emit.Rate = 20
+	Emit.Count = 3
+	Emit.Speed = 142.1599, 96.59863, 66.54762, 49.09864, 38.75851, 31.64966, 24.86394
+	Emit.Angle = 3.141593
+	Emit.Range = 20
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 10.18367, 16.06123, 20.46939, 21.38775, 20.28572, 16.2449, 9.081635
+	Particle.Spin = 5.706022
+	Particle.RGB = -1579, -3630, -3111, -5678, -15732, -27307, -1876218
+	Particle.Alpha = 1, 1, 1, 0.957483, 0.8435374, 0.5714285, 0
+	Particle.Gravity = -20
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = VillageDeathSparks
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1.827957
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 100, 81.46215, 75.54581, 71.99602, 72.39043, 76.33466, 87.77291
+	Emit.Angle = 0.8782948
+	Emit.Range = 21.77419
+	Particle.LifeTime = 3.387097
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 28.82463, 20.05597, 28.54478, 20.33582, 27.98507, 12.31343
+	Particle.Spin = 6.28
+	Particle.RGB = -211359, -143211, -8026, -475018, -357309, -1415665, -1021391
+	Particle.Alpha = 1, 0.9713832, 0.9236884, 0.8330684, 0.7074722, 0.4626391, 0
+	Particle.Gravity = -12.90322
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = PlunderedFire2
+	Emit.Shape = Box
+	Emit.Offset = -24.3083, 36.16602, 7.707504
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 2
+	Emit.Speed = 11.25498, 11.25498, 18.35458, 29.00398, 42.80877, 65.68526, 100
+	Emit.Angle = 0
+	Emit.Range = 15
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 40.40404, 50.99602, 48.20717, 35.05976, 18.32669, 0
+	Particle.Spin = 6.28
+	Particle.RGB = -6221, -18844, -222396, -1277890, -5420752, -10205133, -10338509
+	Particle.Alpha = 0.7928287, 0.9282869, 0.9814815, 0.936255, 0.749004, 0.4422311, 0
+	Particle.Gravity = 15.21739
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = PlunderedFire3
+	Emit.Shape = Box
+	Emit.Offset = 89.56834, 110.0719, -24.82014
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 8.494021, 12.15535, 16.58036, 20.6776, 30.18317, 44.11376, 75.90828
+	Emit.Angle = 0
+	Emit.Range = 13.97849
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 30.30303, 40.23569, 44.10775, 33.96552, 18.62069, 0
+	Particle.Spin = 6.043656
+	Particle.RGB = -6486, -9116, -287932, -1277890, -5486288, -10205133, -10338509
+	Particle.Alpha = 0.7609562, 0.9402391, 0.9800797, 0.959596, 0.8247012, 0.4023904, 0
+	Particle.Gravity = 10.24845
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = fishDeath
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 1
+	Emit.LifeTime = 2.5
+	Emit.Rate = 8
+	Emit.Count = 3
+	Emit.Speed = 1, 1.335027, 2.675124, 3.847714, 4.852789, 5.857865, 7.365482
+	Emit.Angle = 0
+	Emit.Range = 215
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 25.30961, 36.05516, 31.65124, 33.94128, 31.12277, 33.41281, 30.77046
+	Particle.Spin = 0.2
+	Particle.RGB = -8323073, -8323073, -10768897, -8335361, -8133890, -8323073, -8323073
+	Particle.Alpha = 0, 0.1787122, 0.5113465, 0.8033283, 0.515885, 0.1813403, 0
+	Particle.Gravity = -2.258064
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 11
+
+Emitter
+
+	Name = bubbles
+	Emit.Shape = Box
+	Emit.Offset = 0, 0.5, 100
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 8
+	Emit.Count = 2
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 50
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 7.608694, 1.766306, 6.657606, 2.173913, 5.434781, 0
+	Particle.Spin = 0
+	Particle.RGB = -8327937, -8331265, -7895102, -8323073, -5177345, -16744193, -16766797
+	Particle.Alpha = 0.5815217, 0.7567935, 0.8084239, 0.8097826, 0.5108696, 0.1875, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = ShipDeathSplash1
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5
+	Emit.Rate = 10
+	Emit.Count = 10
+	Emit.Speed = 140.3292, 140.3292, 137.4486, 128.3951, 109.8765, 83.53909, 27.16049
+	Emit.Angle = 1.293597
+	Emit.Range = 30
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 41.16481, 58.99987, 72.11991, 81.75494, 88.31496, 94.87498, 100
+	Particle.Spin = 0
+	Particle.RGB = -3674882, -5313287, -5182209, -10558721, -4916738, -3214337, -3346945
+	Particle.Alpha = 0.4011517, 0.4011517, 0.3915547, 0.3646833, 0.2955854, 0.1823416, 0
+	Particle.Gravity = -50
+	Particle.Orbit = 0
+	Particle.SineFreq = 4.705883
+	Particle.SineForce = 0
+	Particle.Image = 7
+
+Emitter
+
+	Name = bombExplosion
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.4
+	Emit.Rate = 30
+	Emit.Count = 20
+	Emit.Speed = 166.7079, 114.7466, 67.86847, 46.97099, 27.76789, 15.90715, 14.21276
+	Emit.Angle = 3
+	Emit.Range = 50
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 71.14857, 70.77142, 26.83428, 56.25143, 39.65714, 24.00571
+	Particle.Spin = 6.28
+	Particle.RGB = -526, -9116, -287932, -409660, -4595201, -1, -1
+	Particle.Alpha = 0.9961905, 0.9885714, 0.96, 0.8304762, 0.44, 0.1371428, 0
+	Particle.Gravity = -24.79675
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 1
+
+Emitter
+
+	Name = campSmoke
+	Emit.Shape = Cone
+	Emit.Offset = 0, 23, 59.35
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 7
+	Particle.LifeTime = 6
+	Particle.LifeExtra = 0
+	Particle.Size = 4.248217, 6.790301, 13.34744, 29.44321, 19.52116, 11.80401, 6.07127
+	Particle.Spin = 0.5288422
+	Particle.RGB = -7192562, -1985425, -1591699, -4673363, -5397860, -8359318, -10782332
+	Particle.Alpha = 0, 0, 0.04899776, 0.2293987, 0.5371703, 0.294964, 0
+	Particle.Gravity = 5
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = ShipDeathSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5797101
+	Emit.Rate = 15
+	Emit.Count = 2
+	Emit.Speed = 193.3189, 188.5468, 178.5252, 167.0719, 147.0288, 119.3501, 58.26619
+	Emit.Angle = 1.155528
+	Emit.Range = 30
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 56.59473, 96.40289, 119.4245, 142.9257, 159.2326, 168.3453
+	Particle.Spin = 0
+	Particle.RGB = -11425537, -7813889, -6559745, -6431233, -7812353, -10105361, -8214529
+	Particle.Alpha = 0.43762, 0.4357006, 0.4357006, 0.4088292, 0.3493282, 0.2264875, 0
+	Particle.Gravity = -75
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = GhostShipSpark
+	Emit.Shape = Ring
+	Emit.Offset = 0, 35, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5
+	Emit.Rate = 10
+	Emit.Count = 10
+	Emit.Speed = 254.452, 254.452, 246.2761, 229.9243, 180.8691, 99.11047, 1
+	Emit.Angle = 0
+	Emit.Range = 55
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 154.7714, 151.3543, 143.9505, 131.9905, 112.6267, 70.4819, 1
+	Particle.Spin = 6.28
+	Particle.RGB = -4784256, -9634048, -16711879, -16711872, -16711808, -16711808, -16711872
+	Particle.Alpha = 0, 0.1142857, 0.247619, 0.1161905, 0.03809524, 0.005714297, 0
+	Particle.Gravity = 50
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = GhostShipOffFog
+	Emit.Shape = Ring
+	Emit.Offset = 0, 35, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 30
+	Emit.Count = 1
+	Emit.Speed = 100, 42.50307, 29.14111, 19.82822, 13.7546, 7.883436, 2.41718
+	Emit.Angle = 0
+	Emit.Range = 60
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 63.26381, 147.0961, 173.5481, 143.0266, 130.818, 142.2127, 200
+	Particle.Spin = 0.05
+	Particle.RGB = -16318720, -12517563, -16711808, -16711872, -16711808, -16711872, -16711808
+	Particle.Alpha = 0, 0.386503, 0.5051125, 0.5541922, 0.5071574, 0.3701432, 0
+	Particle.Gravity = 100
+	Particle.Orbit = 1
+	Particle.SineFreq = 5.913978
+	Particle.SineForce = 0.5806451
+	Particle.Image = 6
+
+Emitter
+
+	Name = BombExplosion2
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5797101
+	Emit.Rate = 20
+	Emit.Count = 2
+	Emit.Speed = 193.3189, 188.5468, 178.5252, 167.0719, 147.0288, 119.3501, 58.26619
+	Emit.Angle = 1.155528
+	Emit.Range = 30
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 56.59473, 96.40289, 119.4245, 142.9257, 159.2326, 168.3453
+	Particle.Spin = 0
+	Particle.RGB = -5712897, -3346689, -8343553, -1510401, -3348225, -6824460, -8214529
+	Particle.Alpha = 1, 1, 0.9760192, 0.8968825, 0.7505995, 0.3908873, 0
+	Particle.Gravity = -75
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = CrateSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5797101
+	Emit.Rate = 15
+	Emit.Count = 1
+	Emit.Speed = 109.5393, 108.3811, 103.362, 94.48215, 85.98837, 71.31728, 44.29161
+	Emit.Angle = 1.155528
+	Emit.Range = 12
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 56.59473, 96.40289, 119.4245, 142.9257, 159.2326, 168.3453
+	Particle.Spin = 0
+	Particle.RGB = -11425537, -7813889, -4723201, -1510401, -7812353, -10105361, -8214529
+	Particle.Alpha = 0.6679462, 0.6621881, 0.6410749, 0.6142035, 0.5527831, 0.4414588, 0
+	Particle.Gravity = -75
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 7
+
+Emitter
+
+	Name = ShipDeathSplashBubbles
+	Emit.Shape = Cone
+	Emit.Offset = 0, 7.553955, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 11.64516
+	Emit.Count = 1
+	Emit.Speed = 8.494021, 8.888447, 7.705176, 8.494021, 8.099602, 6.127487, 1
+	Emit.Angle = 3.141593
+	Emit.Range = 32.8125
+	Particle.LifeTime = 1.693548
+	Particle.LifeExtra = 0
+	Particle.Size = 18.80264, 52.45395, 9.467102, 33.13158, 2.424462, 11.85526, 1
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 1, 0.5776892, 0.4342629, 0.3187251, 0.1992032, 0.09163344, 0
+	Particle.Gravity = -3.623188
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = ShipDeathEndBubbles
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 1
+	Emit.LifeTime = 2
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 9.628438, 5.314219, 1.908254, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 60
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 44.43878, 6.657143, 30.09388, 1, 9.458251, 1
+	Particle.Spin = 0
+	Particle.RGB = -1510403, -1640961, -3219201, -1905156, -15960339, -14586993, -16753005
+	Particle.Alpha = 0.4554794, 0.9518349, 0.9885321, 0.9678899, 0.8600917, 0.6169724, 0
+	Particle.Gravity = -1
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 0
+
+Emitter
+
+	Name = ShipHitFlash2
+	Emit.Shape = Cone
+	Emit.Offset = -5, 0, 0
+	Emit.Delay = 0.2
+	Emit.LifeTime = 0.7
+	Emit.Rate = 20
+	Emit.Count = 1
+	Emit.Speed = 6.482595, 3.976264, 2.566454, 1.469939, 1, 1, 1.313288
+	Emit.Angle = 1.317442
+	Emit.Range = 15
+	Particle.LifeTime = 0.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 27.79271, 1, 15.8215, 1, 4.800384, 1
+	Particle.Spin = 2
+	Particle.RGB = -526, -5212, -148092, -1277890, -9952489, -11720418, -13354911
+	Particle.Alpha = 0.8862745, 0.8784314, 0.8529412, 0.8098039, 0.7196078, 0.572549, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 10
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = ShipHitBits2
+	Emit.Shape = Cone
+	Emit.Offset = -5, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.25
+	Emit.Rate = 10
+	Emit.Count = 5
+	Emit.Speed = 142.1599, 96.59863, 66.54762, 49.09864, 38.75851, 31.64966, 24.86394
+	Emit.Angle = 3.141593
+	Emit.Range = 10
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 5.464708, 10.51177, 14.2, 16.52941, 17.69412, 16.52941, 13.03529
+	Particle.Spin = 5.706022
+	Particle.RGB = -1579, -3630, -3111, -5678, -15732, -27307, -1876218
+	Particle.Alpha = 1, 1, 1, 0.957483, 0.8435374, 0.5714285, 0
+	Particle.Gravity = -20
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = MajorFireSmoke2
+	Emit.Shape = Ring
+	Emit.Offset = 95, 123.9655, -19.42
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 6
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 12
+	Emit.Range = 5
+	Particle.LifeTime = 12
+	Particle.LifeExtra = 0
+	Particle.Size = 43.02385, 46.32909, 34.52464, 48.3752, 42.55167, 58.76311, 61.59618
+	Particle.Spin = 0.9420001
+	Particle.RGB = -15000539, -12698050, -11447996, -9013924, -7500171, -5988210, -4539724
+	Particle.Alpha = 0, 0.1910946, 0.3864043, 0.25, 0.1455224, 0.07835823, 0
+	Particle.Gravity = 3
+	Particle.Orbit = 0
+	Particle.SineFreq = 4
+	Particle.SineForce = 1
+	Particle.Image = 6
+
+Emitter
+
+	Name = plusOne
+	Emit.Shape = Cone
+	Emit.Offset = -115, 210, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 50, 50, 50, 50, 50, 50, 50
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6607774, 0.3233216, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 13
+
+Emitter
+
+	Name = WaterMissBigSplash
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.5797101
+	Emit.Rate = 15
+	Emit.Count = 1
+	Emit.Speed = 109.5393, 108.3811, 103.362, 94.48215, 85.98837, 71.31728, 44.29161
+	Emit.Angle = 1.155528
+	Emit.Range = 12
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 56.59473, 96.40289, 119.4245, 142.9257, 159.2326, 168.3453
+	Particle.Spin = 0
+	Particle.RGB = -11425537, -7813889, -4723201, -1510401, -7812353, -10105361, -8214529
+	Particle.Alpha = 0.2419047, 0.2342857, 0.2228571, 0.1961905, 0.1466666, 0.08380949, 0
+	Particle.Gravity = -75
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = WaterMissBits
+	Emit.Shape = Cone
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0.7526882
+	Emit.Rate = 15
+	Emit.Count = 5
+	Emit.Speed = 56.73072, 55.8283, 53.42185, 48.60894, 40.48715, 30.56052, 16.12179
+	Emit.Angle = 2.638938
+	Emit.Range = 10
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 5.661438, 10.1291, 3.441705, 8.10041, 2.109863, 2.99776, 1
+	Particle.Spin = 5.706022
+	Particle.RGB = -983297, -2098945, -2491905, -2950657, -2228993, -2098433, -1245185
+	Particle.Alpha = 0.7376682, 0.7242153, 0.6838565, 0.6188341, 0.5358744, 0.3856502, 0
+	Particle.Gravity = -24
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = woodPlusOne
+	Emit.Shape = Cone
+	Emit.Offset = -110, 210, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 50, 50, 50, 50, 50, 50, 50
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6572438, 0.319788, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 13
+
+Emitter
+
+	Name = CardPlusOne
+	Emit.Shape = Cone
+	Emit.Offset = -105, 210, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 0, 0, 0, 0, 0, 0
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6413428, 0.3144876, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 13
+
+Emitter
+
+	Name = RumPlusOne
+	Emit.Shape = Cone
+	Emit.Offset = -106, 210, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 1
+	Emit.Count = 1
+	Emit.Speed = 8, 8, 8, 8, 8, 8, 8
+	Emit.Angle = 0
+	Emit.Range = 1
+	Particle.LifeTime = 2
+	Particle.LifeExtra = 0
+	Particle.Size = 50, 50, 50, 50, 50, 50, 50
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 0, 1, 1, 0.6413428, 0.3021201, 0, 0
+	Particle.Gravity = 0
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 13
+
+Emitter
+
+	Name = whirlBubbles
+	Emit.Shape = Cone
+	Emit.Offset = 0, -5, 0
+	Emit.Delay = 7.5
+	Emit.LifeTime = 23
+	Emit.Rate = 50
+	Emit.Count = 1
+	Emit.Speed = 11.77152, 34.15143, 12.4171, 31.13875, 10.04999, 36.94892, 9.404419
+	Emit.Angle = 0
+	Emit.Range = 90
+	Particle.LifeTime = 1.3
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 110.778, 66.60439, 108.3382, 66.60439, 110.778, 1
+	Particle.Spin = 2.674815
+	Particle.RGB = -16744193, -1, -1, -16744193, -1, -1, -16744193
+	Particle.Alpha = 0.002197802, 0.007448792, 0.02979517, 0.08938545, 0.08379889, 0.01489758, 0
+	Particle.Gravity = -22.22222
+	Particle.Orbit = 0.6666667
+	Particle.SineFreq = 1.388889
+	Particle.SineForce = 0
+	Particle.Image = 2
+
+Emitter
+
+	Name = BombBubbles2
+	Emit.Shape = Cone
+	Emit.Offset = 0, -0.7462769, 0
+	Emit.Delay = 1
+	Emit.LifeTime = 3
+	Emit.Rate = 15
+	Emit.Count = 5
+	Emit.Speed = 45.27845, 29.05569, 17.67554, 8.95884, 4.116225, 1.694918, 0
+	Emit.Angle = 0
+	Emit.Range = 140
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 24.71258, 5.544913, 16.36364, 4.556885, 12.65868, 2.58084
+	Particle.Spin = 0
+	Particle.RGB = -6366724, -9585412, -10113538, -2491137, -14764547, -11170055, -13068804
+	Particle.Alpha = 0.6786427, 0.6746507, 0.6606786, 0.6167665, 0.5209581, 0.3002421, 0
+	Particle.Gravity = -3.488369
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 1
+	Particle.Image = 0
+
+Emitter
+
+	Name = curse1
+	Emit.Shape = Ring
+	Emit.Offset = 0, 18.71494, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 10
+	Emit.Count = 1
+	Emit.Speed = 1, 1, 1, 1, 1, 1, 1
+	Emit.Angle = 0
+	Emit.Range = 2.713178
+	Particle.LifeTime = 3
+	Particle.LifeExtra = 0
+	Particle.Size = 41.42012, 75.14793, 98.22485, 115.0888, 125.4438, 129.8817, 131.6568
+	Particle.Spin = 0
+	Particle.RGB = -16711936, -16711808, -16711808, -16711872, -16711808, -16711872, -16711872
+	Particle.Alpha = 0, 0.03747535, 0.09467453, 0, 0.005917132, 0, 0
+	Particle.Gravity = 1.162792
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 3
+
+Emitter
+
+	Name = curse2
+	Emit.Shape = Ring
+	Emit.Offset = 0, 27.63974, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 25
+	Emit.Count = 2
+	Emit.Speed = 9.152941, 9.541176, 11.09412, 13.22941, 16.3353, 22.15882, 34.38823
+	Emit.Angle = 0
+	Emit.Range = 20.28985
+	Particle.LifeTime = 1.5
+	Particle.LifeExtra = 0
+	Particle.Size = 1, 17.30588, 26.81765, 29.34118, 25.65294, 10.31765, 1
+	Particle.Spin = 2.566022
+	Particle.RGB = -16711808, -8323200, -8323200, -8323200, -8323200, -8323200, -8323200
+	Particle.Alpha = 0, 0.04279602, 0.08416545, 0.08987159, 0.06276745, 0.02995718, 0
+	Particle.Gravity = 12
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 6
+
+Emitter
+
+	Name = BombFuse1
+	Emit.Shape = Sphere
+	Emit.Offset = -34.95576, 93.36284, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 0
+	Emit.Rate = 29.82353
+	Emit.Count = 6
+	Emit.Speed = 12.27197, 7.379767, 3.814262, 1.741293, 0, 0, 0
+	Emit.Angle = 0
+	Emit.Range = 16.76113
+	Particle.LifeTime = 0.8016194
+	Particle.LifeExtra = 0
+	Particle.Size = 41.55224, 37.9403, 30.0597, 18.89552, 10.68657, 3.298509, 1.820898
+	Particle.Spin = 1.881458
+	Particle.RGB = -1050, -4150, -14757, -30929, -31704, -36280, -145758
+	Particle.Alpha = 0, 0.9452736, 0.8441128, 0.6268657, 0.3631841, 0.1824212, 0
+	Particle.Gravity = -100
+	Particle.Orbit = 0
+	Particle.SineFreq = 1
+	Particle.SineForce = 0
+	Particle.Image = 5
+
+Emitter
+
+	Name = bombRing
+	Emit.Shape = Ring
+	Emit.Offset = 0, 0, 0
+	Emit.Delay = 0
+	Emit.LifeTime = 1
+	Emit.Rate = 10
+	Emit.Count = 10
+	Emit.Speed = 261.4381, 175.212, 108.3427, 65.22968, 31.79504, 11.55831, 1
+	Emit.Angle = 0
+	Emit.Range = 130
+	Particle.LifeTime = 1
+	Particle.LifeExtra = 0
+	Particle.Size = 0, 110.424, 216.4311, 293.2862, 346.2898, 388.6926, 422.2615
+	Particle.Spin = 0
+	Particle.RGB = -1, -1, -1, -1, -1, -1, -1
+	Particle.Alpha = 1, 0.6519434, 0.4028268, 0.2385159, 0.1130742, 0.0424028, 0
+	Particle.Gravity = -30
+	Particle.Orbit = 0
+	Particle.SineFreq = 0
+	Particle.SineForce = 0
+	Particle.Image = 7
+
+Effect
+
+	Name = BombEffect
+	Emitter = BombBubbles1
+	Emitter = BombBigSplash
+	Emitter = fishDeath
+	Emitter = bombExplosion
+	Emitter = BombExplosion2
+	Emitter = BombBubbles2
+	Emitter = bombRing
+
+Effect
+
+	Name = VolcanoEffect
+	Emitter = VolcanoSparks
+	Emitter = VolcanoSmoke
+
+Effect
+
+	Name = VolcanoTeam0
+	Emitter = Team0Sparks
+	Emitter = Team0Smoke
+
+Effect
+
+	Name = VolcanoTeam1
+	Emitter = Team1Sparks
+	Emitter = Team1Smoke
+
+Effect
+
+	Name = VolcanoTeam2
+	Emitter = Team2Sparks
+	Emitter = Team2Smoke
+
+Effect
+
+	Name = VolcanoTeam3
+	Emitter = Team3Sparks
+	Emitter = Team3Smoke
+
+Effect
+
+	Name = VolcanoTeam4
+	Emitter = Team4Sparks
+	Emitter = Team4Smoke
+
+Effect
+
+	Name = VolcanoTeam5
+	Emitter = Team5Sparks
+	Emitter = Team5Smoke
+
+Effect
+
+	Name = VolcanoTeam6
+	Emitter = Team6Sparks
+	Emitter = Team6Smoke
+
+Effect
+
+	Name = VolcanoTeam7
+	Emitter = Team7Sparks
+	Emitter = Team7Smoke
+
+Effect
+
+	Name = TownHit
+	Emitter = HitSmoke
+	Emitter = HitFlash
+	Emitter = HitChunks
+
+Effect
+
+	Name = VillageHit
+	Emitter = VillageDamage
+	Emitter = VillageHitChunks
+
+Effect
+
+	Name = MissWater
+	Emitter = WaterMissSplash
+	Emitter = WaterMissSmallSplashes
+	Emitter = WaterMissBigSplash
+	Emitter = WaterMissBits
+
+Effect
+
+	Name = ShipDamageMinor
+	Emitter = ShipMinorFire
+
+Effect
+
+	Name = ShipDamageMajor
+	Emitter = ShipMajorFire1
+	Emitter = ShipMajorSmoke1
+	Emitter = ShipMajorFire2
+	Emitter = ShipMajorSmoke2
+
+Effect
+
+	Name = TownPlundered
+	Emitter = PlunderedFire1
+	Emitter = PlunderedFire2
+	Emitter = PlunderedFire3
+
+Effect
+
+	Name = TownDeath
+	Emitter = TownDeathBoom
+
+Effect
+
+	Name = ShipDeath
+	Emitter = ShipDeathBubbles
+	Emitter = ShipDeathSplash1
+	Emitter = ShipDeathSplash
+	Emitter = ShipDeathSplashBubbles
+	Emitter = ShipDeathEndBubbles
+
+Effect
+
+	Name = ShipFullSpeed
+	Emitter = ShipFullSpeedWake
+	Emitter = ShipFullSpeedTail
+	Emitter = ShipFullSpeedSmoke1
+	Emitter = ShipFullSpeedSmoke2
+
+Effect
+
+	Name = ShipWake
+	Emitter = ShipWakeBubbles
+	Emitter = bubbles
+
+Effect
+
+	Name = ShipRepair
+	Emitter = ShipRepairEmitter
+
+Effect
+
+	Name = ShipRepair0
+	Emitter = ShipRepairEmitter0
+
+Effect
+
+	Name = ShipRepair1
+	Emitter = ShipRepairEmitter1
+
+Effect
+
+	Name = ShipRepair2
+	Emitter = ShipRepairEmitter2
+
+Effect
+
+	Name = ShipRepair3
+	Emitter = ShipRepairEmitter3
+
+Effect
+
+	Name = ShipRepair4
+	Emitter = ShipRepairEmitter4
+
+Effect
+
+	Name = ShipRepair5
+	Emitter = ShipRepairEmitter5
+
+Effect
+
+	Name = ShipRepair6
+	Emitter = ShipRepairEmitter6
+
+Effect
+
+	Name = ShipRepair7
+	Emitter = ShipRepairEmitter7
+
+Effect
+
+	Name = ShipUpgrade
+	Emitter = ShipUpgradePuff
+
+Effect
+
+	Name = TownUpgrade
+	Emitter = TUpgradePuff
+
+Effect
+
+	Name = ShipHit
+	Emitter = ShipHitFlash
+	Emitter = ShipHitBits
+	Emitter = ShipHitSmoke
+	Emitter = ShipHitFlash2
+	Emitter = ShipHitBits2
+
+Effect
+
+	Name = CannonTrail
+	Emitter = TrailEmitter
+
+Effect
+
+	Name = MissLand
+	Emitter = LandMissPuff
+	Emitter = LandMissSmoke
+
+Effect
+
+	Name = TownDamageMinor
+	Emitter = MinorSmoke1
+	Emitter = MinorSmoke2
+
+Effect
+
+	Name = TownDamageMajor
+	Emitter = MajorFire1
+	Emitter = MajorFire2
+	Emitter = MajorFire3
+	Emitter = MajorFireSmoke3
+	Emitter = MajorFireSmoke2
+
+Effect
+
+	Name = VillageEffect
+	Emitter = Campfire
+	Emitter = campSmoke
+
+Effect
+
+	Name = GhostShipOn
+	Emitter = GhostShipFog
+	Emitter = GhostShipSpark
+
+Effect
+
+	Name = GhostShipOff
+	Emitter = GhostShipOffSparks
+	Emitter = GhostShipOffFog
+
+Effect
+
+	Name = VillageDeath
+	Emitter = VillageDeathBoom
+	Emitter = VillageDeathSparks
+
+Effect
+
+	Name = Whirlpool
+	Emitter = WhirlEmit
+	Emitter = whirlBubbles
+
+Effect
+
+	Name = CrateSpawn
+	Emitter = CrateSpawnBubbles
+	Emitter = CrateSpawnSplash
+	Emitter = CrateSplash
+
+Effect
+
+	Name = WhirlpoolEffect
+	Emitter = WPShipSplash
+
+Effect
+
+	Name = CardGathered
+	Emitter = CardParticles
+	Emitter = CardPlusOne
+
+Effect
+
+	Name = WoodGathered
+	Emitter = WoodParticles
+	Emitter = woodPlusOne
+
+Effect
+
+	Name = WoodCurse
+	Emitter = WoodSwirl
+
+Effect
+
+	Name = GoldGathered
+	Emitter = GoldParticles
+	Emitter = plusOne
+
+Effect
+
+	Name = GoldCurse
+	Emitter = GoldSwirl
+
+Effect
+
+	Name = RumGathered
+	Emitter = RumParticles
+	Emitter = RumPlusOne
+
+Effect
+
+	Name = RumCurse
+	Emitter = RumSwirl
+
+Effect
+
+	Name = CurseMojo
+	Emitter = curse1
+	Emitter = curse2
+
+Effect
+
+	Name = BombFuse
+	Emitter = BombFuse1
+

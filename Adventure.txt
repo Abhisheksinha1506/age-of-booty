@@ -1,0 +1,1334 @@
+Adventure = 0
+		// AI = 0 // Trained Monkey	: Easiest to beat
+		// AI = 1 // Black Jack		: Villages and crates
+		// AI = 2 // Dread Pirate Spork	: Merchants and towns
+		// AI = 3 // Admiral Enis	: Most difficult to beat
+		// AI = 4 // Bloody Mary	: Attacks enemy ships
+		// AI = 5 // Filthy McScuppers	: Cannon heavy focuses on towns
+		// AI = 6 // Bonnie Bigwig	: Likes to help
+		// -------------- Challenge special AIs -------------------------
+		// AI = 7 // Charlie Noble	: Trained Monkey clone
+		// AI = 8 // Trained Monkey	: More aggressive Trained Monkey
+		// AI = 9 // Pretty Penny	: Independent town taker
+		// AI = 10 // Poxy Phil		: Trained Monkey clone
+		// AI = 11 // Ol' Double Patch	: Powerful but slow and unobservant
+		// AI = 12 // Dirty Dickens	: The Twins clone
+		// AI = 13 // One Eyed Annie	: Admiral Enis clone
+		// AI = 14 // Fisheye		: 
+		// AI = 15 // Gangway Galway	:
+		// AI = 16 // Handsome Helga
+		// AI = 17 // Bigbeard
+		// AI = 18 // Sir Bacon
+		// AI = 19 // Old Salty
+		// AI = 20 // Elva Lavallee
+		// AI = 21 // Pegleg Pete
+		// AI = 22 // Dungbie Dan
+		// AI = 23 // Shark Bait Bill
+
+
+
+		// Team = 0			: Red Hand
+		// Team = 1			: Sea Devils
+		// Team = 2			: Serpent Lords
+		// Team = 3			: Dirty Raiders
+		// Team = 4			: Gold Doubloons
+		// Team = 5			: Poison Talons
+		// Team = 6			: Purple Plague
+		// Team = 7			: Pink Death
+
+	MapName = IDS_MenuAdventure_0
+	AvailableInTrialVersion = True
+	Challenge = 0
+		ChallengeName = IDS_Challengename_0
+		ChallengeID = 0		// used to track profile completion
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG		
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		// Image0 = pirate_copy.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_0_FlavorText1
+		Text1 = IDS_Challenge_0_FlavorText2		
+		Text2 = IDS_MenuAdventure_0
+		Text3 = IDS_Challenge_0_FlavorText3
+		Text4 = IDS_Challenge_0_FlavorText4
+
+		Map = Adventure_01_BH.map	// Be Happy #1
+
+		Team = 0
+			Building = 1,1		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 1
+				Cannon = 1	
+				Pos = 2,2	// 0,0 is the top left hex
+
+
+	Challenge = 1
+		ChallengeName = IDS_Challengename_1
+		ChallengeID = 1
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_devils.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_1_FlavorText1
+		Text1 = IDS_Challenge_1_FlavorText2
+		Text2 = IDS_MenuAdventure_0
+		Text3 = IDS_Challenge_1_FlavorText3
+		Text4 = IDS_Challenge_1_FlavorText4
+
+		Map = Adventure_02_SS.map	// Sails Spotted! #2
+
+		Team = 0
+			Building = 4,3		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 0
+				Cannon = 1	
+				Pos = 3,3	// 0,0 is the top left hex
+
+
+
+		Team = 1			// Sea Devils - Blue
+			Building = 14,1		// Enemy's Lair
+			AI = 21			// Pegleg Pete
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 14,2
+
+	Challenge = 2
+		ChallengeName = IDS_Challengename_2
+		ChallengeID = 2
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG		
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+		
+		//start screen data
+		Image0 = patch_sea_devils.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_2_FlavorText1
+		Text1 = IDS_Challenge_2_FlavorText2
+		Text2 = IDS_MenuAdventure_0
+		Text3 = IDS_Challenge_2_FlavorText3
+		Text4 = IDS_Challenge_2_FlavorText4
+
+		Map = Adventure_03_HT.map	// Hang Together #3
+
+		Team = 0
+			Building = 1,1		// Player's Lair
+			Player
+				Speed = 2
+				Armor = 0
+				Cannon = 2	
+				Pos = 2,2	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,3
+
+	
+		Team = 1			// Sea Devils - Blue
+			Building = 20,5		// Enemy's Lair
+			AI = 5			// Filthy McScupper
+				Speed = 1
+				Armor = 1
+				Cannon = 1
+				Pos = 19,5
+
+			AI = 0			// Trained Monkey
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 19,5
+
+				
+Adventure = 1
+	MapName = IDS_MenuAdventure_1
+	Challenge = 0
+		ChallengeName = IDS_Challengename_3
+		ChallengeID = 3
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_pink_death.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_3_FlavorText1
+		Text1 = IDS_Challenge_3_FlavorText2
+		Text2 = IDS_MenuAdventure_1
+		Text3 = IDS_Challenge_3_FlavorText3
+		Text4 = IDS_Challenge_3_FlavorText4
+		
+		Map = Adventure_04_BH.map	// Bee's Hive #4
+
+		Team = 0
+			Building = 1,10		// Player's Lair
+			Player
+				Speed = 0
+				Armor = 0
+				Cannon = 0	
+				Pos = 2,11	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,12
+
+		Team = 7			// Pink Death - Pink
+			Building = 1,5		// Enemy's Lair
+			AI = 6			// Bonnie Bigwig
+				Speed = 0
+				Armor = 1
+				Cannon = 1
+				Pos = 2,6
+
+
+
+	Challenge = 1
+		ChallengeName = IDS_Challengename_4
+		ChallengeID = 4
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_pink_death.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_4_FlavorText1
+		Text1 = IDS_Challenge_4_FlavorText2
+		Text2 = IDS_MenuAdventure_1
+		Text3 = IDS_Challenge_4_FlavorText3
+		Text4 = IDS_Challenge_4_FlavorText4
+		
+		Map = Adventure_05_QR.map	// Queen's Revenge #5
+
+		Team = 0
+			Building = 11,1		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 0
+				Cannon = 1	
+				Pos = 11,2	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 2,12
+
+		Team = 7			// Pink Death - Pink
+			Building = 17,12	// Enemy's Lair
+			AI = 6			// Bonnie Bigwig
+				Speed = 1
+				Armor = 0
+				Cannon = 3
+				Pos = 16,13
+
+			AI = 7			// Charlie Noble
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 16,14
+
+			AI = 22			// Dungbie Dan
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 15,12
+
+
+	Challenge = 2
+		ChallengeName = IDS_Challengename_5
+		ChallengeID = 5
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_pink_death.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_5_FlavorText1
+		Text1 = IDS_Challenge_5_FlavorText2
+		Text2 = IDS_MenuAdventure_1
+		Text3 = IDS_Challenge_5_FlavorText3
+		Text4 = IDS_Challenge_5_FlavorText4
+		
+		Map = Adventure_06_FM.map	// Filthy Moon #6
+
+		Team = 0
+			Building = 6,14		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 0
+				Cannon = 0	
+				Pos = 7,14	// 0,0 is the top left hex
+
+			AI = 9			// Pretty Penny for challenges
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 7,15
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 8,14
+
+		Team = 7			// Pink Death - Pink
+			Building = 14,14	// Enemy's Lair
+			AI = 5			// Filthy McScupper
+				Speed = 0
+				Armor = 0
+				Cannon = 1
+				Pos = 13,14
+
+			AI = 7			// Charlie Noble
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 13,15
+
+			AI = 22			// Dungbie Dan
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 12,14
+
+				
+Adventure = 2
+	MapName = IDS_MenuAdventure_2
+	Challenge = 0
+		ChallengeName = IDS_Challengename_6
+		ChallengeID = 6
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_poison_talon.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_6_FlavorText1
+		Text1 = IDS_Challenge_6_FlavorText2
+		Text2 = IDS_MenuAdventure_2
+		Text3 = IDS_Challenge_6_FlavorText3
+		Text4 = IDS_Challenge_6_FlavorText4
+		
+		Map = Adventure_07_BF.map	// Brute Force #7
+
+		Team = 0
+			Building = 2,2		// Player's Lair
+			Player
+				Speed = 0
+				Armor = 0
+				Cannon = 0	
+				Pos = 3,2	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 3,3
+
+
+		Team = 5			// Poison Talons - Orange
+			Building = 18,2	// Enemy's Lair
+			AI = 2			// Dread Pirate Spork
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 17,2
+
+			AI = 10			// Poxy Phil
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 17,3
+
+	Challenge = 1
+		ChallengeName = IDS_Challengename_7
+		ChallengeID = 7
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_poison_talon.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_7_FlavorText1
+		Text1 = IDS_Challenge_7_FlavorText2
+		Text2 = IDS_MenuAdventure_2
+		Text3 = IDS_Challenge_7_FlavorText3
+		Text4 = IDS_Challenge_7_FlavorText4
+		
+		Map = Adventure_08_BI.map	// Broken Isles #8
+
+		Team = 0
+			Building = 7,1		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 0
+				Cannon = 1	
+				Pos = 7,2	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 6,3
+
+
+		Team = 5			// Poison Talons - Orange
+			Building = 11,1	// Enemy's Lair
+			AI = 2			// Dread Pirate Spork
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 11,2
+
+			AI = 10			// Poxy Phil
+				Speed = 2
+				Armor = 0
+				Cannon = 0
+				Pos = 12,3
+
+	Challenge = 2
+		ChallengeName = IDS_Challengename_8
+		ChallengeID = 8
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_poison_talon.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_8_FlavorText1
+		Text1 = IDS_Challenge_8_FlavorText2
+		Text2 = IDS_MenuAdventure_2
+		Text3 = IDS_Challenge_8_FlavorText3
+		Text4 = IDS_Challenge_8_FlavorText4
+
+		Map = Adventure_09_AV.map	// Avast #9
+
+		Team = 0
+			Building = 5,14		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 0
+				Cannon = 1	
+				Pos = 6,15	// 0,0 is the top left hex
+
+			AI = 9			// Pretty Penny for challenges
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 6,16
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 7,14
+
+
+		Team = 5			// Poison Talons - Orange
+			Building = 12,18	// Enemy's Lair
+			AI = 2			// Dread Pirate Spork
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 12,19
+
+			AI = 10			// Poxy Phil
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 13,19
+
+			AI = 12			// Dirty Dickens
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 11,19
+
+			AI = 13			// One Eyed Annie
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 12,20
+
+				
+
+Adventure = 3
+	MapName = IDS_MenuAdventure_3
+	Challenge = 0
+		ChallengeName = IDS_Challengename_9
+		ChallengeID = 9
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_gold_doubloons.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_9_FlavorText1
+		Text1 = IDS_Challenge_9_FlavorText2
+		Text2 = IDS_MenuAdventure_3
+		Text3 = IDS_Challenge_9_FlavorText3
+		Text4 = IDS_Challenge_9_FlavorText4
+		
+		Map = Adventure_10_NG.map	// Nightingales #10
+
+		Team = 0
+			Building = 10,1		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 1
+				Cannon = 1	
+				Pos = 10,2	// 0,0 is the top left hex
+
+			AI = 9			// Pretty Penny for challenges
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 9,2
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 11,2
+
+
+		Team = 4			// Gold Doubloons - Gold
+			Building = 19,21	// Enemy's Lair
+
+			AI = 11			// Ol' Double Patch
+				Speed = 0
+				Armor = 0
+				Cannon = 2
+				Pos = 18,22
+
+			AI = 14			// Fisheye
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 17,21
+
+
+	Challenge = 1
+		ChallengeName = IDS_Challengename_10
+		ChallengeID = 10
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_gold_doubloons.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_10_FlavorText1
+		Text1 = IDS_Challenge_10_FlavorText2
+		Text2 = IDS_MenuAdventure_3
+		Text3 = IDS_Challenge_10_FlavorText3
+		Text4 = IDS_Challenge_10_FlavorText4
+		
+		Map = Adventure_11_PC.map	// Ports o' Call #11
+
+		Team = 0
+			Building = 12,10	// Player's Lair
+			Player
+				Speed = 2
+				Armor = 0
+				Cannon = 1	
+				Pos = 12,11	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 11,11
+
+			AI = 9			// Pretty Penny for challenges
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 13,11
+
+
+		Team = 4			// Gold Doubloons - Gold
+			Building = 19,5	// Enemy's Lair
+
+			AI = 11			// Ol' Double Patch
+				Speed = 0
+				Armor = 2
+				Cannon = 2
+				Pos = 18,6
+
+			AI = 14			// Fisheye
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 17,5
+
+	
+	Challenge = 2
+		ChallengeName = IDS_Challengename_11
+		ChallengeID = 11
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_gold_doubloons.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_11_FlavorText1
+		Text1 = IDS_Challenge_11_FlavorText2
+		Text2 = IDS_MenuAdventure_3
+		Text3 = IDS_Challenge_11_FlavorText3
+		Text4 = IDS_Challenge_11_FlavorText4
+
+		Map = Adventure_12_DB.map	// Danger Bay #12
+
+		Team = 0
+			Building = 1,1		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 1
+				Cannon = 1	
+				Pos = 2,2	// 0,0 is the top left hex
+
+		Team = 4			// Gold Doubloons - Gold
+			Building = 20,1		// Enemy's Lair
+
+			AI = 4			// Ol' Double Patch
+				Speed = 2
+				Armor = 0
+				Cannon = 2
+				Pos = 20,2
+
+			AI = 15			// Gangway Galway
+				Speed = 2
+				Armor = 0
+				Cannon = 0
+				Pos = 20,2
+						
+Adventure = 4
+	MapName = IDS_MenuAdventure_4
+	Challenge = 0
+		ChallengeName = IDS_Challengename_12
+		ChallengeID = 12
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_12_FlavorText1
+		Text1 = IDS_Challenge_12_FlavorText2
+		Text2 = IDS_MenuAdventure_4
+		Text3 = IDS_Challenge_12_FlavorText3
+		Text4 = IDS_Challenge_12_FlavorText4
+
+		Map = Adventure_13_GB.map	// Gibbet #13
+
+		Team = 0
+			Building = 9,5		// Player's Lair
+			Player
+				Speed = 2
+				Armor = 0
+				Cannon = 1	
+				Pos = 9,6	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 10,6
+
+		Team = 2			// Serpent Lords - Green
+			Building = 5,15		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 6,16
+
+			AI = 5			// Filthy McScupper
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 6,17
+
+
+	Challenge = 1
+		ChallengeName = IDS_Challengename_13
+		ChallengeID = 13
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		// Image1 = pirate_copy.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_13_FlavorText1
+		Text1 = IDS_Challenge_13_FlavorText2
+		Text2 = IDS_MenuAdventure_4
+		Text3 = IDS_Challenge_13_FlavorText3
+		Text4 = IDS_Challenge_13_FlavorText4
+
+		Map = Adventure_14_BoM.map	// Barrel o' Monkeys #14
+
+		Team = 0
+		Building = 1,5		// Player's Lair
+		Player
+			Speed = 1
+			Armor = 1
+			Cannon = 3
+			Pos = 2,6
+
+			AI = 21		// Pegleg Pete on your side
+			Speed = 0
+			Armor = 0
+			Cannon = 0
+			Pos = 3,6
+
+		Team = 2		// Serpent Lords - Green
+		Building = 19,5		// Enemy's Lair
+		AI = 8			// Trained Monkey
+			Speed = 1
+			Armor = 0
+			Cannon = 0
+			Pos = 18,6
+		AI = 8			// Trained Monkey
+			Speed = 1
+			Armor = 0
+			Cannon = 0
+			Pos = 18,7
+		AI = 8			// Trained Monkey
+			Speed = 0
+			Armor = 0
+			Cannon = 1
+			Pos = 17,6
+
+		AI = 8			// Trained Monkey
+			Speed = 0
+			Armor = 0
+			Cannon = 1
+			Pos = 17,7
+
+	Challenge = 2
+		ChallengeName = IDS_Challengename_14
+		ChallengeID = 14
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_dirty_raiders.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_14_FlavorText1
+		Text1 = IDS_Challenge_14_FlavorText2
+		Text2 = IDS_MenuAdventure_4
+		Text3 = IDS_Challenge_14_FlavorText3
+		Text4 = IDS_Challenge_14_FlavorText4
+
+		Map = Adventure_15_MV.map	// Maiden Voyage #15
+
+		Team = 0
+			Building = 4,3		// Player's Lair
+			Player
+				Speed = 0
+				Armor = 0
+				Cannon = 0	
+				Pos = 5,3	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 6,3
+
+		Team = 2			// Serpent Lords - Green
+			Building = 17,1		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 17,2
+
+			AI = 3			// Admiral Enis
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 16,3
+
+		Team = 3			// Dirty Raiders - Brown
+			Building = 23,5	// Enemy's Lair
+
+			AI = 1			// Black Jack
+				Speed = 0
+				Armor =0
+				Cannon = 2
+				Pos = 22,6
+
+			AI = 16			// Handsome Helga
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 22,7
+
+			AI = 17			// Bigbeard
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 21,6
+
+
+
+Adventure = 5
+	MapName = IDS_MenuAdventure_5
+	Challenge = 0
+		ChallengeName = IDS_Challengename_15
+		ChallengeID = 15
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_purple_rage.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_15_FlavorText1
+		Text1 = IDS_Challenge_15_FlavorText2
+		Text2 = IDS_MenuAdventure_5
+		Text3 = IDS_Challenge_15_FlavorText3
+		Text4 = IDS_Challenge_15_FlavorText4
+
+		Map = Adventure_16_TC.map	// Tattered Canvas #16
+
+		Team = 0
+			Building = 10,4		// Player's Lair
+			Player
+				Speed = 2
+				Armor = 0
+				Cannon = 0	
+				Pos = 10,5	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 9,5
+
+		Team = 2			// Serpent Lords - Green
+			Building = 3,21		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 4,22
+
+			AI = 3			// Admiral Enis
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 4,23
+
+		Team = 6			// Purple Plague - Purple
+
+			Building = 17,21	// Enemy's Lair
+
+			AI = 18			// Sir Bacon
+				Speed = 0
+				Armor =0
+				Cannon = 2
+				Pos = 16,22
+
+			AI = 19			// Old Salty
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 16,23
+
+			AI = 20			// Elva LaVallee
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 15,21
+	Challenge = 1
+		ChallengeName = IDS_Challengename_16
+		ChallengeID = 16
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_purple_rage.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_16_FlavorText1
+		Text1 = IDS_Challenge_16_FlavorText2
+		Text2 = IDS_MenuAdventure_5
+		Text3 = IDS_Challenge_16_FlavorText3
+		Text4 = IDS_Challenge_16_FlavorText4
+
+		Map = Adventure_17_AL.map	// Auckland #17
+
+		Team = 0
+			Building = 1,1		// Player's Lair
+			Player
+				Speed = 2
+				Armor = 0
+				Cannon = 0	
+				Pos = 2,2	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 3,1
+
+		Team = 2			// Serpent Lords - Green
+			Building = 1,7		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,8
+
+			AI = 3			// Admiral Enis
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,9
+
+			AI = 23			// Shark Bait Bill
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 3,7
+
+		Team = 6			// Purple Plague - Purple
+
+			Building = 1,12		// Enemy's Lair
+
+			AI = 18			// Sir Bacon
+				Speed = 0
+				Armor =0
+				Cannon = 2
+				Pos = 2,13
+
+			AI = 19			// Old Salty
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,14
+
+			AI = 20			// Elva LaVallee
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 3,12
+
+	Challenge = 2
+		ChallengeName = IDS_Challengename_17
+		ChallengeID = 17
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_purple_rage.png
+		Image2 = patch_dirty_raiders.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_17_FlavorText1
+		Text1 = IDS_Challenge_17_FlavorText2
+		Text2 = IDS_MenuAdventure_5
+		Text3 = IDS_Challenge_17_FlavorText3
+		Text4 = IDS_Challenge_17_FlavorText4
+
+		Map = Adventure_18_SR.map	// Sirocco #18
+
+		Team = 0
+			Building = 10,15	// Player's Lair
+			Player
+				Speed = 0
+				Armor = 0
+				Cannon = 0	
+				Pos = 9,15	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 8,15
+
+		Team = 6			// Purple Plague - Purple
+
+			Building = 14,15		// Enemy's Lair
+
+			AI = 20			// Elva LaVallee
+				Speed = 0
+				Armor = 1
+				Cannon = 0
+				Pos = 15,15
+
+			AI = 18			// Sir Bacon
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 16,15
+
+		Team = 3			// Dirty Raiders - Brown
+			Building = 14,10		// Enemy's Lair
+
+			AI = 1			// Black Jack
+				Speed = 0
+				Armor =0
+				Cannon = 1
+				Pos = 15,10
+
+			AI = 16			// Handsome Helga
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 16,10
+
+
+		Team = 2			// Serpent Lords - Green
+			Building = 10,10	// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 9,10
+
+			AI = 3			// Admiral Enis
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 8,10
+
+
+	
+Adventure = 6
+	MapName = IDS_MenuAdventure_6
+	Challenge = 0
+		ChallengeName = IDS_Challengename_18
+		ChallengeID = 18
+		Difficulty = IDS_MenuAdventure_DifficultyEasy
+		TrophyIcon = Earned_Easy.PNG
+		TrophyIconEmpty = Not_Earned_Easy.PNG
+		TrophyIconLocked = Locked_Easy.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_purple_rage.png
+		Image2 = patch_dirty_raiders.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_18_FlavorText1
+		Text1 = IDS_Challenge_18_FlavorText2
+		Text2 = IDS_MenuAdventure_6
+		Text3 = IDS_Challenge_18_FlavorText3
+		Text4 = IDS_Challenge_18_FlavorText4
+
+		Map = Adventure_19_SC.map	// Scurvy #19
+
+		Team = 0
+			Building = 1,1		// Player's Lair
+			Player
+				Speed = 1
+				Armor = 0
+				Cannon = 1	
+				Pos = 2,2	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 0
+				Cannon = 1
+				Pos = 3,1
+
+		Team = 6			// Purple Plague - Purple
+
+			Building = 1,5		// Enemy's Lair
+
+			AI = 20			// Elva LaVallee
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,6
+
+			AI = 18			// Sir Bacon
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 3,5
+
+		Team = 3			// Dirty Raiders - Brown
+			Building = 1,9		// Enemy's Lair
+
+			AI = 1			// Black Jack
+				Speed = 0
+				Armor =0
+				Cannon = 2
+				Pos = 2,10
+
+			AI = 16			// Handsome Helga
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 3,9
+
+
+		Team = 2			// Serpent Lords - Green
+			Building = 1,13		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 2,14
+
+			AI = 3			// Admiral Enis
+				Speed = 1
+				Armor = 0
+				Cannon = 0
+				Pos = 3,13
+
+
+
+	Challenge = 1
+		ChallengeName = IDS_Challengename_19
+		ChallengeID = 19
+		Difficulty = IDS_MenuAdventure_DifficultyMedium
+		TrophyIcon = Earned_Medium.PNG
+		TrophyIconEmpty = Not_Earned_Medium.PNG
+		TrophyIconLocked = Locked_Medium.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_dirty_raiders.png
+		// Image2 = pirate_copy.png
+		// Image3 = pirate_copy.png
+		Text0 = IDS_Challenge_19_FlavorText1
+		Text1 = IDS_Challenge_19_FlavorText2
+		Text2 = IDS_MenuAdventure_6
+		Text3 = IDS_Challenge_19_FlavorText3
+		Text4 = IDS_Challenge_19_FlavorText4
+
+		Map = Adventure_20_SA.map	// Sangre #20
+
+		Team = 0
+			Building = 9,13		// Player's Lair
+			Player
+				Speed = 2
+				Armor = 0
+				Cannon = 0	
+				Pos = 9,14	// 0,0 is the top left hex
+
+			AI = 21			// Pegleg Pete on your side
+				Speed = 1
+				Armor = 1
+				Cannon = 1
+				Pos = 8,15
+
+
+		Team = 2			// Serpent Lords - Green
+			Building = 7,10		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 6,11
+
+			AI = 3			// Admiral Enis
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 5,10
+
+			AI = 23			// Shark Bait Bill
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 6,12
+
+		Team = 3			// Dirty Raiders - Brown
+			Building = 11,10	// Enemy's Lair
+
+			AI = 1			// Black Jack
+				Speed = 0
+				Armor =0
+				Cannon = 2
+				Pos = 12,10
+
+			AI = 16			// Handsome Helga
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 12,12
+
+			AI = 17			// Bigbeard
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 13,12
+
+	Challenge = 2
+		ChallengeName = IDS_Challengename_20
+		ChallengeID = 20
+		Difficulty = IDS_MenuAdventure_DifficultyHard
+		TrophyIcon = Earned_Hard.PNG
+		TrophyIconEmpty = Not_Earned_Hard.PNG
+		TrophyIconLocked = Locked_Hard.PNG
+		FlavorArt = Null
+
+		//start screen data
+		Image0 = patch_sea_serpents.png
+		Image1 = patch_dirty_raiders.png
+		Image2 = patch_purple_rage.png
+		Image3 = patch_sea_devils.png
+		Text0 = IDS_Challenge_20_FlavorText1
+		Text1 = IDS_Challenge_20_FlavorText2
+		Text2 = IDS_MenuAdventure_6
+		Text3 = IDS_Challenge_20_FlavorText3
+		Text4 = IDS_Challenge_20_FlavorText4
+
+		Map = Adventure_21_MM.map	// Moonlight Massacre #21
+
+		Team = 0
+			Building = 18,1		// Player's Lair
+			Player
+				Speed = 0
+				Armor = 0
+				Cannon = 0	
+				Pos = 18,2	// 0,0 is the top left hex
+
+		Team = 2			// Serpent Lords - Green
+			Building = 1,9		// Enemy's Lair
+
+			AI = 4			// Bloody Mary
+				Speed = 2
+				Armor = 1
+				Cannon = 1
+				Pos = 2,10
+
+		Team = 3			// Dirty Raiders - Brown
+			Building = 35,9		// Enemy's Lair
+
+			AI = 1			// Black Jack
+				Speed = 0
+				Armor =0
+				Cannon = 3
+				Pos = 34,10
+
+			AI = 17			// Bigbeard
+				Speed = 0
+				Armor = 0
+				Cannon = 0
+				Pos = 34,11
+
+		Team = 1			// Sea Devils - Blue
+			Building = 1,24		// Enemy's Lair
+
+			AI = 21			// Pegleg Pete No LONGER on your side
+				Speed = 1
+				Armor = 2
+				Cannon = 1
+				Pos = 2,25
+
+		Team = 6			// Purple Plague - Purple
+			Building = 35,24
+
+			AI = 20			// Elva LaVallee
+				Speed = 2
+				Armor = 0
+				Cannon = 0
+				Pos = 34,25

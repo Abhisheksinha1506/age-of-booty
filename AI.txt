@@ -1,0 +1,863 @@
+//WEIGHT
+//    HEALTHY =    (integer) units of health.  Anything above this value is considered "rather healthy."
+//    FAR =        (integer) units of distance in hexes.  Anything above this value is considered "rather far."
+//    CLOSE =        (integer) units of distance in hexes.  Anything above this value is considered "not close."
+//    PRODUCTIVE = (integer) number of workers in a town.  Anything above this value is considered "rather productive."
+//	  NEARESTGHOSTSHIPDIST = (integer) The closest distance to a target (town) that an AI ship will use the GhostShip curse.
+//    FARTHESTGHOSTSHIPDIST = (integer) The furthest distance to a target (town) that an AI ship will use the GhostShip curse.
+//	  NEARESTPOWDERKEGDIST = (integer) The closest distance to a target (town) that an AI ship will use the PowderKeg curse.
+//	  FARTHESTPOWDERKEGDIST = (integer) The furthest distance to a target (town) that an AI ship will use the PowderKeg curse.
+//	  NUMBEROFCANNONS = (float) Scalar weight applied to the number of cannons of a town when determining which town to capture, this is added to the "threat" weight.
+//	  ENEMYREPAIR = (float) Scalar weight added for each enemy that is within repair distance of a town when determining which town to capture, this is added to the "enemyRepair" weight for each enemy ship in repair.
+//	  TOWNDISTANCE = (float) Scalar weight applied to the distance to a town when determining which town to capture, this is added to the "logistic" weight.
+//	  DISTANCETOPIRATEBASE = (float) Scalar weight applied to the distance to a town from the pirate base when determining which town to capture, this is added to the "pirateBaseDistance" weight.
+//	  TOWNVULNERABILITY = (float) Scalar weight applied to the current health of a town in comparison to the town with the lowest health when determining which town to capture, this is added to the "vulnerability" weight.
+//	  TOWNRESOURCE = (float) Scalar weight added to the total number of resources of that type, for each resource in production of a town, this is used when determining the "value" weight of a town when determining which town to capture.
+//	  VILLAGERESOURCE = (float) Scalar weight added to the total number of resources of that type, for each resource in production of a village, this is used when determining the "value" weight of a town when determining which town to capture.
+//	  TOWNRESOURCEVALUE = (float) Scalar weight applied to the resource value of a town when determining which town to capture, this is added to the "value" weight.
+//
+//CHARACTER
+//    Multiplayer { 0 or 1 }           = when true (1), character is available in multiplayer lobby
+//    LazyUpgradeShip  {0 or 1}        = when true (1), upgrade ship only when there is a surplus (+1) of the necessary resources
+//    LazyUpgradeTown  {0 or 1}        = when true (1), upgrade towns only when there is a surplus (+1) of the necessary resources
+//    LazyHireWorker  {0 or 1}         = when true (1), hire workers only when there is a surplus (+1) of the necessary resources
+//    PreferredShipUpgrade = {NONE, SPEED, ARMOR, CANNON}
+//	  FetchCrateScalar  (float)		   = the multiplier when considering to fetch a crate as opposed to other tactics ( the higher the scalar, the more likely the AI will choose this tactic )
+//	  PlunderFrigateScalar  (float)	   = the multiplier when considering to plunder a frigate as opposed to other tactics ( the higher the scalar, the more likely the AI will choose this tactic )
+//	  PlunderVillageScalar  (float)	   = the multiplier when considering to plunder a village as opposed to other tactics ( the higher the scalar, the more likely the AI will choose this tactic )
+//    PlunderTownScalar  (float)	   = the multiplier when considering to plunder a town as opposed to other tactics ( the higher the scalar, the more likely the AI will choose this tactic )
+//    DefendRadius  (integer)          = distance in hexes -- consider towns under seige within this radius
+//    AssistRadius  (integer)          = distance in hexes -- consider teammates under attack within this radius
+//    PerceivedThreatRadius  (integer) = distance in hexes -- consider enemies within this range as potential threats to me (and allied entities)
+//    ImminentThreatRadius  (integer)  = distance in hexes -- consider enemies within this range as imminent threats to me (and allied entities)
+//    TacticalRadius (integer)         = distance in hexes -- when enroute to an objective, commit to action within this distance from the objective
+//                                                            (i.e. "the point of no return")
+//    RepairHealthLevel  (integer)     = units of health   -- repair when health gets below this level
+//                                                            (i.e. "the point of no return")
+//    AwareTime = delay in seconds before noticing whirlpools
+
+WEIGHT
+    HEALTHY = 22
+    FAR = 30
+    CLOSE = 8
+    PRODUCTIVE = 2
+    NUMBEROFCANNONS = 1
+	ENEMYREPAIR = 1.0
+	TOWNDISTANCE = 2
+	DISTANCETOPIRATEBASE = 1.25
+	TOWNVULNERABILITY = 1
+	TOWNRESOURCE = 1
+	VILLAGERESOURCE = 1
+	TOWNRESOURCEVALUE = 1.25
+	NEARESTGHOSTSHIPDIST = 5
+	FARTHESTGHOSTSHIPDIST = 12
+	NEARESTPOWDERKEGDIST = 4
+	FARTHESTPOWDERKEGDIST = 8
+
+
+CHARACTER
+    //
+    //  Trained Monkey
+    //
+    // Easiest to beat. Easily distracted by short term goals.
+    Id = AICharacter00
+    Text = AIDescription00
+    Image = AI_1_Portrait.png
+    Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.33, 0.33, 0.34
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 4
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 1
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 2.2
+
+CHARACTER
+    //
+    //  Black Jack
+    //
+    // Focused on villages and crates.
+    Id = AICharacter01
+    Text = AIDescription01
+    Image = AI_2_Portrait.png
+    Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+    // Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+    Upgrade1 = 0.66, 0.17, 0.17
+    Upgrade2 = 0.66, 0.17, 0.17
+    Upgrade3 = 0.66, 0.17, 0.17
+    Upgrade4 = 0.17, 0.66, 0.17
+    Upgrade5 = 0.17, 0.66, 0.17
+    Upgrade6 = 0.17, 0.66, 0.17
+    Upgrade7 = 0.17, 0.17, 0.66
+    Upgrade8 = 0.17, 0.17, 0.66
+    Upgrade9 = 0.17, 0.17, 0.66
+    FetchCrateScalar = 3
+    PlunderFrigateScalar = 1
+    PlunderVillageScalar = 2
+    PlunderTownScalar = 1
+    DefendRadius = 2
+    AssistRadius = 8
+    PerceivedThreatRadius = 16
+    ImminentThreatRadius = 12
+    TacticalRadius = 5
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Dread Pirate Spork
+    //
+    // Focused on merchants and towns.
+    Id = AICharacter02
+    Text = AIDescription02
+    Image = AI_3_Portrait.png
+    Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.25, 0.25, 0.50
+	Upgrade3 = 0.25, 0.25, 0.50
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 1
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2.2
+    DefendRadius = 32
+    AssistRadius = 6
+    PerceivedThreatRadius = 5
+    ImminentThreatRadius = 3    
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Admiral Enis
+    //
+    // Most challenging to beat.
+    Id = AICharacter03
+    Text = AIDescription03
+    Image = AI_4_Portrait.png
+    Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 0
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 1.00, 0.00, 0.00
+	Upgrade2 = 0.00, 0.00, 1.00
+	Upgrade3 = 0.00, 1.00, 0.00
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+    FetchCrateScalar = 2
+	PlunderFrigateScalar = 3.5
+	PlunderVillageScalar = 2.5
+	PlunderTownScalar = 4
+    DefendRadius = 24
+    AssistRadius = 12
+    PerceivedThreatRadius = 6
+    ImminentThreatRadius = 3   
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Bloody Mary
+    //
+    // Focused on attacking enemy ships.
+    Id = AICharacter04
+    Text = AIDescription04
+    Image = AI_5_Portrait.png
+	Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 1
+    LazyHireWorker = 0
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 1.00, 0.00, 0.00
+	Upgrade2 = 0.25, 0.25, 0.50
+	Upgrade3 = 0.25, 0.25, 0.50
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.50, 0.25, 0.25
+	Upgrade7 = 0.50, 0.25, 0.25
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+    FetchCrateScalar = 2
+	PlunderFrigateScalar = 3
+	PlunderVillageScalar = 2
+	PlunderTownScalar = 3
+    DefendRadius = 4
+    AssistRadius = 4
+    PerceivedThreatRadius = 3
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 8
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Filthy McScuppers
+    //
+    // cannon heavy, focuses on towns
+    Id = AICharacter05
+    Text = AIDescription05
+    Image = AI_6_Portrait.png
+	Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.25, 0.25, 0.50
+	Upgrade3 = 0.25, 0.25, 0.50
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+    FetchCrateScalar = 3
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 3.2
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Bonnie Bigwig
+    //
+    // Likes to help
+    Id = AICharacter06
+    Text = AIDescription06
+    Image = AI_7_Portrait.png
+	Multiplayer = 1
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 0
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 1.00, 0.00, 0.00
+	Upgrade2 = 0.00, 0.00, 1.00
+	Upgrade3 = 0.33, 0.33, 0.34
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1.4
+	PlunderTownScalar = 2.2
+    DefendRadius = 12
+    AssistRadius = 2
+    PerceivedThreatRadius = 10
+    ImminentThreatRadius = 8
+    TacticalRadius = 6
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Charlie Noble
+    //
+    // Slow but dangerous
+    Id = AICharacter07
+    Text = AIDescription07
+    Image = CharBallsy.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.33, 0.33, 0.34
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 4
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 1
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 2.2
+
+CHARACTER
+    //
+    //  Trained Monkey for Barrel o' Monkeys Challenge
+    //
+    // Distracted by crates.
+    Id = AICharacter08
+    Text = AIDescription08
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.50, 0.50, 0.00
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.50, 0.50, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.50, 0.50, 0.00
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.50, 0.50, 0.00
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.50, 0.50, 0.00
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2.2
+    DefendRadius = 6
+    AssistRadius = 2
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 4
+    TacticalRadius = 5
+    RepairHealthLevel = 4
+    AwareTime = 2.1
+
+CHARACTER
+    //
+    //  Pretty Penny for Challenges
+    //	
+    //	
+    //	Good town taker and town defender. Bad Ship Assistant and Merchant hunter.
+    //	
+    Id = AICharacter09
+    Text = AIDescription09
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.67, 0.00
+	Upgrade2 = 0.33, 0.67, 0.00
+	Upgrade3 = 0.33, 0.67, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1.4
+	PlunderTownScalar = 2.2
+    DefendRadius = 12
+    AssistRadius = 2
+    PerceivedThreatRadius = 10
+    ImminentThreatRadius = 8
+    TacticalRadius = 6
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Poxy Phil
+    //	
+    //	
+    // 
+    Id = AICharacter10
+    Text = AIDescription10
+    Image = CharBallsy.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.33, 0.33, 0.34
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 4
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 2
+	PlunderTownScalar = 2.3
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 2.2
+
+CHARACTER
+    //
+    //  Ol' Double Patch --- Can't see too far!
+    //	
+    //	Powerful but not attentive
+    // 
+    Id = AICharacter11
+    Text = AIDescription11
+    Image = CharBallsy.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 0
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.00, 0.00, 1.00
+	Upgrade2 = 0.00, 0.00, 1.00
+	Upgrade3 = 0.00, 0.00, 1.00
+	Upgrade4 = 0.00, 1.00, 0.00
+	Upgrade5 = 0.00, 1.00, 0.00
+	Upgrade6 = 0.00, 1.00, 0.00
+	Upgrade7 = 1.00, 0.00, 0.00
+	Upgrade8 = 1.00, 0.00, 0.00
+	Upgrade9 = 1.00, 0.00, 0.00
+	FetchCrateScalar = 1
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2
+    DefendRadius = 1
+    AssistRadius = 1
+    PerceivedThreatRadius = 1
+    ImminentThreatRadius = 1
+    TacticalRadius = 2
+    RepairHealthLevel = 2
+    AwareTime = 2.2
+
+CHARACTER
+    //
+    //  Dirty Dickens
+    //
+    // Easiest to beat. Easily distracted by short term goals.
+    Id = AICharacter12
+    Text = AIDescription12
+    Image = AI_1_Portrait.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.33, 0.33, 0.34
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 4
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 1
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 2.2
+
+
+CHARACTER
+    //
+    //  One Eyed Annie
+    //	
+
+    Id = AICharacter13
+    Text = AIDescription13
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.67, 0.00
+	Upgrade2 = 0.33, 0.67, 0.00
+	Upgrade3 = 0.33, 0.67, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1.4
+	PlunderTownScalar = 2.2
+    DefendRadius = 12
+    AssistRadius = 2
+    PerceivedThreatRadius = 10
+    ImminentThreatRadius = 8
+    TacticalRadius = 6
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+
+CHARACTER
+    //
+    //  Fisheye
+    //
+    Id = AICharacter14
+    Text = AIDescription14
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.50, 0.50, 0.00
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.50, 0.50, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.50, 0.50, 0.00
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.50, 0.50, 0.00
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.50, 0.50, 0.00
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2.2
+    DefendRadius = 6
+    AssistRadius = 2
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 4
+    TacticalRadius = 5
+    RepairHealthLevel = 4
+    AwareTime = 2.1
+
+CHARACTER
+    //
+    //  Gangway Galway
+    //
+    // cannon heavy, focuses on towns
+    Id = AICharacter15
+    Text = AIDescription15
+    Image = AI_6_Portrait.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.25, 0.25, 0.50
+	Upgrade3 = 0.25, 0.25, 0.50
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+    FetchCrateScalar = 3
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 3.2
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+
+CHARACTER
+    //
+    //  Handsome Helga
+    //
+    Id = AICharacter16
+    Text = AIDescription16
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.50, 0.50, 0.00
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.50, 0.50, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.50, 0.50, 0.00
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.50, 0.50, 0.00
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.50, 0.50, 0.00
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2.2
+    DefendRadius = 6
+    AssistRadius = 2
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 4
+    TacticalRadius = 5
+    RepairHealthLevel = 4
+    AwareTime = 2.1
+
+
+CHARACTER
+    //
+    //  Bigbeard
+    //
+    Id = AICharacter17
+    Text = AIDescription17
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.50, 0.50, 0.00
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.50, 0.50, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.50, 0.50, 0.00
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.50, 0.50, 0.00
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.50, 0.50, 0.00
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2.2
+    DefendRadius = 6
+    AssistRadius = 2
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 4
+    TacticalRadius = 5
+    RepairHealthLevel = 4
+    AwareTime = 2.1
+
+CHARACTER
+    //
+    //  Sir Bacon
+    //	
+    //	Powerful but not attentive
+    // 
+    Id = AICharacter18
+    Text = AIDescription18
+    Image = CharBallsy.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 0
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.00, 0.00, 1.00
+	Upgrade2 = 0.00, 0.00, 1.00
+	Upgrade3 = 0.00, 0.00, 1.00
+	Upgrade4 = 0.00, 1.00, 0.00
+	Upgrade5 = 0.00, 1.00, 0.00
+	Upgrade6 = 0.00, 1.00, 0.00
+	Upgrade7 = 1.00, 0.00, 0.00
+	Upgrade8 = 1.00, 0.00, 0.00
+	Upgrade9 = 1.00, 0.00, 0.00
+	FetchCrateScalar = 1
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2
+    DefendRadius = 1
+    AssistRadius = 1
+    PerceivedThreatRadius = 1
+    ImminentThreatRadius = 1
+    TacticalRadius = 2
+    RepairHealthLevel = 2
+    AwareTime = 2.2
+
+
+CHARACTER
+    //
+    //  Old Salty
+    //
+    Id = AICharacter19
+    Text = AIDescription19
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.50, 0.50, 0.00
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.50, 0.50, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.50, 0.50, 0.00
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.50, 0.50, 0.00
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.50, 0.50, 0.00
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1
+	PlunderTownScalar = 2.2
+    DefendRadius = 6
+    AssistRadius = 2
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 4
+    TacticalRadius = 5
+    RepairHealthLevel = 4
+    AwareTime = 2.1
+
+CHARACTER
+    //
+    //  Elva LaVallee
+    //
+    // Focused on attacking enemy ships.
+    Id = AICharacter20
+    Text = AIDescription20
+    Image = AI_5_Portrait.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 1
+    LazyHireWorker = 0
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 1.00, 0.00, 0.00
+	Upgrade2 = 0.25, 0.25, 0.50
+	Upgrade3 = 0.25, 0.25, 0.50
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.50, 0.25, 0.25
+	Upgrade7 = 0.50, 0.25, 0.25
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+    FetchCrateScalar = 2
+	PlunderFrigateScalar = 3
+	PlunderVillageScalar = 2
+	PlunderTownScalar = 3
+    DefendRadius = 4
+    AssistRadius = 4
+    PerceivedThreatRadius = 3
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 8
+    AwareTime = 1.9
+
+
+CHARACTER
+    //
+    //  Pegleg Pete for Challenges
+    //	
+    //	Good town taker and town defender. Bad Ship Assistant and Merchant hunter.
+    //	
+    Id = AICharacter21
+    Text = AIDescription21
+    Image = CharMonkey.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.67, 0.00
+	Upgrade2 = 0.33, 0.67, 0.00
+	Upgrade3 = 0.33, 0.67, 0.00
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 2
+	PlunderFrigateScalar = 1
+	PlunderVillageScalar = 1.4
+	PlunderTownScalar = 2.2
+    DefendRadius = 12
+    AssistRadius = 2
+    PerceivedThreatRadius = 10
+    ImminentThreatRadius = 8
+    TacticalRadius = 6
+    RepairHealthLevel = 5
+    AwareTime = 1.9
+
+CHARACTER
+    //
+    //  Dungbie Dan
+    //
+    // Easiest to beat. Easily distracted by short term goals.
+    Id = AICharacter22
+    Text = AIDescription22
+    Image = AI_1_Portrait.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.33, 0.33, 0.34
+	Upgrade3 = 0.33, 0.33, 0.34
+	Upgrade4 = 0.33, 0.33, 0.34
+	Upgrade5 = 0.33, 0.33, 0.34
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+	FetchCrateScalar = 4
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 1
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 6
+    AwareTime = 2.2
+
+CHARACTER
+    //
+    //  Shark Bait Bill
+    //
+    // cannon heavy, focuses on towns
+    Id = AICharacter23
+    Text = AIDescription23
+    Image = AI_6_Portrait.png
+    LazyUpgradeShip = 0
+    LazyUpgradeTown = 0
+    LazyHireWorker = 1
+	// Order is Speed, Armor, Cannon. The sum for each upgrade should be 1.0
+	Upgrade1 = 0.33, 0.33, 0.34
+	Upgrade2 = 0.25, 0.25, 0.50
+	Upgrade3 = 0.25, 0.25, 0.50
+	Upgrade4 = 0.00, 0.50, 0.50
+	Upgrade5 = 0.00, 0.50, 0.50
+	Upgrade6 = 0.33, 0.33, 0.34
+	Upgrade7 = 0.33, 0.33, 0.34
+	Upgrade8 = 0.33, 0.33, 0.34
+	Upgrade9 = 0.33, 0.33, 0.34
+    FetchCrateScalar = 3
+	PlunderFrigateScalar = 2
+	PlunderVillageScalar = 3
+	PlunderTownScalar = 3.2
+    DefendRadius = 5
+    AssistRadius = 5
+    PerceivedThreatRadius = 2
+    ImminentThreatRadius = 2
+    TacticalRadius = 5
+    RepairHealthLevel = 5
+    AwareTime = 1.9

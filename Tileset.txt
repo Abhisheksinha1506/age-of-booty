@@ -1,0 +1,288 @@
+//
+// Note: the .map files index into this list, so do not re-order.
+//
+// Index = 0..254
+// Editable = allow map editor to place this tile
+//
+
+TILE
+
+	Index = 0
+	MiniMapIndex = 1
+	Id = Water
+	Type = Water
+	Editable
+
+TILE
+//	No longer used
+
+	Index = 1
+	MiniMapIndex = 0
+	Id = Jungle
+	Models = cosmetic_jungle
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Jungle
+	tileSelectorImage = jungle.png
+	
+TILE
+
+	Index = 2
+	MiniMapIndex = 8
+	Id = Rum
+	Models = rum_resource, rum_production
+	BlockerBits = Center
+	ResourceType = Rum
+	Facets = ResourceFacet
+	EditorDesc = IDS_TileDesc_SugarCane
+	tileSelectorImage = sugarcane.png
+	Editable
+
+TILE
+
+	Index = 3
+	MiniMapIndex = 12
+	Id = Forest
+	Models = wood_resource, wood_production
+	BlockerBits = Center
+	ResourceType = Wood
+	Facets = ResourceFacet
+	EditorDesc = IDS_TileDesc_Forest
+	tileSelectorImage = forest.png
+	Editable
+	
+TILE
+//	No longer used
+
+	Index = 4
+	MiniMapIndex = 0
+	Id = Cliff
+	Models = cosmetic_sand_to_grass
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Cliff
+	tileSelectorImage = cosmeticgrass.png
+
+TILE
+
+	Index = 5
+	MiniMapIndex = 13
+	Id = Mountain
+	Models = gold_resource, gold_production
+	BlockerBits = Center
+	ResourceType = Gold
+	Facets = ResourceFacet
+	EditorDesc = IDS_TileDesc_Mountain
+	tileSelectorImage = mountain.png
+	Editable
+	
+TILE
+
+	Index = 6
+	MiniMapIndex = 0
+	Id = L01
+	Models = cosmetic_grass
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Cosmetic1
+	tileSelectorImage = cosmeticgrass.png
+	Editable
+
+TILE
+
+	Index = 7
+	MiniMapIndex = 0
+	Id = L02
+	Models = cosmetic_palmtree
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Cosmetic2
+	tileSelectorImage = palmtree.png
+	Editable
+
+TILE
+
+	Index = 8
+	MiniMapIndex = 0
+	Id = L03
+	Models = cosmetic_sand_no_rocks
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Cosmetic3
+	tileSelectorImage = sandnorocks.png
+	Editable
+	
+TILE
+
+	Index = 9
+	MiniMapIndex = 0
+	Id = L04
+	Models = cosmetic_sand_with_rocks
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Cosmetic4
+	tileSelectorImage = sandwithrocks.png
+	Editable
+
+TILE
+
+	Index = 10
+	MiniMapIndex = 0
+	Id = Cliff
+	Models = cosmetic_sand_to_grass
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Cosmetic5
+	tileSelectorImage = sandtograss.png
+	Editable
+
+// Index = 11 (UNUSED)
+// Index = 12 (UNUSED)
+// Index = 13 (UNUSED)
+// Index = 14 (UNUSED)
+// Index = 15 (UNUSED)
+
+TILE
+
+	Index = 16
+	Id = Ship
+	Models = Ship_Speed_01, Ship_Speed_02, Ship_Speed_03, Ship_Speed_04, Ship_Armor_01, Ship_Armor_02, Ship_Armor_03, Ship_Armor_04, Ship_Cannon_01, Ship_Cannon_02, Ship_Cannon_03, Ship_Cannon_04
+	Type = Player
+	Facets = CombatFacet, MovementFacet, PathFindFacet, FloatingFacet
+	BlockerBits = Center
+
+	Health = 10
+	MaxHealth = 10
+	Cannons = 1
+	MoveRate = 0.83
+	AttackRange = 1.1
+	HitChance = 0.75
+	
+TILE
+
+	Index = 17
+	Id = Frigate
+	Models = Frigate
+	Type = Frigate
+	NameId = IDS_FRIGATE
+	Facets = CombatFacet, FrigateFacet, MovementFacet, PathFindFacet, FloatingFacet, WanderFacet
+	BlockerBits = Center
+
+	Health = 6
+	MaxHealth = 6
+	Cannons = 1
+	MoveRate = 0.4
+	AttackRange = 1.5
+	HitChance = 0.40
+	
+	LootCount = 1
+
+	GoldWeight = 0
+	RumWeight  = 0
+	WoodWeight = 0
+	CardWeight = 5
+	
+TILE
+
+	Index = 18
+	MiniMapIndex = 5
+	Id = PirateBase
+	Models = Pirates_Lair
+	Type = Base
+	NameId = IDS_PIRATE_BASE
+	Facets = CombatFacet, BuildingFacet, RepairYardFacet
+	BlockerBits = Center,N,NW,SW,SE,NE
+	EditorDesc = IDS_TileDesc_PirateBase
+	tileSelectorImage = pirateLair.png
+	Editable
+
+	RepairTime = 5.0	// time in seconds to repair 100% damage
+
+	MinimumSeparation = 2
+	Invulnerable
+	Cannons = 3
+	AttackRange = 2.1
+	HitChance = 0.40
+	FiringAngle = 60
+	
+TILE
+
+	Index = 19
+	MiniMapIndex = 2
+	Id = Town
+	Models = identity_flag, Town_Plundered, Town_Upgrade1, Town_Upgrade2, Town_Upgrade3
+	Type = Town
+	Facets = CombatFacet, BuildingFacet, RepairYardFacet
+	BlockerBits = Center
+	EditorDesc = IDS_TileDesc_Town
+	tileSelectorImage = town.png
+	Editable
+
+	RepairTime = 30.0	// time in seconds to repair 100% damage
+
+	MinimumSeparation = 2
+	Health = 0
+	MaxHealth = 0
+	Cannons = 0
+	MoveRate = 0
+	AttackRange = 1.7
+	HitChance = 0.50
+	
+	NumWorkers = 2
+	
+TILE
+
+	Index = 20
+	Id = Village
+	Models = Pirate_Village
+	Type = Village
+	NameId = IDS_VILLAGE
+	Facets = CombatFacet, BuildingFacet
+	BlockerBits = Center
+	
+	Health = 5
+	MaxHealth = 5
+	Cannons = 1
+	MoveRate = 0
+	AttackRange = 1.7
+	HitChance = 0.20
+	
+	NumWorkers = 1
+	
+TILE
+
+	Index = 21
+	Id = Crate
+	Models = Crate, CrateMagic
+	Type = Crate
+	Facets = CargoFacet, FloatingFacet
+	BlockerBits = 0
+	
+	LootCount = 1
+
+	GoldWeight = 1
+	RumWeight  = 1
+	WoodWeight = 1
+	CardWeight = 0
+
+TILE
+
+	Index = 22
+	Id = Whirlpool
+//	Models = Whirlpool
+	Type = Whirlpool
+	Facets = WhirlpoolFacet
+	BlockerBits = 0
+
+	Time1 = 2.2	// warmup time (changed from 2.5 to 2.2)
+	Time2 = 20	// active teleporter
+
+	Time3 = 2.0	// Sinker spin time
+	Time4 = 1.0	// Sinker sink time
+	Time5 = 0.3	// Sinker pause time
+
+TILE
+
+	Index = 23
+	Id = Bomb
+	Models = bomb
+	Type = Bomb
+	Facets = BombFacet, CombatFacet, FloatingFacet
+	BlockerBits = 0
+	Invulnerable
+
+	Time1 = 1.5	// warmup (was 2.0)
+	Time2 = 1.5	// flashing

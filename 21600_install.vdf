@@ -1,0 +1,26 @@
+"installscript"
+{
+	"registry"
+	{
+		"string"
+		{
+			"HKEY_LOCAL_MACHINE\\SOFTWARE\\CAPCOM\\AGE OF BOOTY"
+			{
+				"InstallDir"		"%INSTALLDIR%"
+			}
+		}
+	}
+	"Run Process"
+	{
+		"DirectX"
+		{
+			"process 1"		"%INSTALLDIR%\\DirectX\\DXSETUP.exe"
+			"command 1"		"/silent"
+			"NoCleanUp"		"1"
+		}
+	}
+}
+"kvsignatures"
+{
+	"installscript"		"2182a38fd7955ae421f148cddab41abd92b383758bebff51d53395e62762dfeac19b3b15ff1b3ef466498e91a1b79e53c8e61ed8f1597582543b600c1fbfc248eb9539c72545e8963cbfeecde7e5026d55d301ac5cbfa744f7ebc8431e88cea19a53e9e615233402f924566d85754e9fa68cd734fabf4021637517cfad1b9eb6"
+}

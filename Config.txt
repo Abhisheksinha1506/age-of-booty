@@ -1,0 +1,79 @@
+Config.TrialMap = Marauders.map
+
+Config.TitleSafeWidthPercent 0
+Config.TitleSafeHeightPercent 0
+
+Config.ToastExpireTime = 3.0
+
+Config.CursorMoveRate = 1200            // Bigger is faster
+Config.MaxCameraSpeed = 7200.0         // 0 or negative to disable smooth scrolling camera; Bigger is faster
+Config.ViewRange_16x9 = 1200
+Config.ViewRange_8x9 = 1697			// 16x9range * sqrt( (16/9) / (8/9) )
+Config.ViewRange_4x3 = 1386			// 16x9range * sqrt( (16/9) / (4/3) )
+Config.ViewRange_2x3 = 1960			// 16x9range * sqrt( (16/9) / (2/3) )
+Config.MinViewRange = 650
+Config.MinViewAngle = 38.0		// Angle in degrees
+Config.MaxViewAngle = 60.0		// Angle in degrees
+
+Config.DefaultAmbient = 0x888888	// 0xrrggbb
+Config.TintedAmbient = 0x808080		// 0xrrggbb
+
+//---- Visual ----//
+Config.CannonShotAngle = 30
+
+//---- Time ----//
+Config.BuildTime = 45                  // resource production time
+Config.CannonSecondsPerShot = 2        // all cannons
+Config.TownBuildHealthTime = 4.0       // the time in seconds to repair 1 town fortification
+Config.ShipRespawnTime = 5             // the time in seconds between being sunk and being at your Lair ( changed back to 5 from 10 )
+Config.ShipSinkTime = 2                // how long in seconds a dead ship prevents other ships from sailing onto its hex 
+
+//---- Pirate Ship Combat ----//
+Config.ShipRespawnHealthPercent = 0.8  // After you sink: changed from 100% in order to make you think if you want to rush back out or not (was 0.7)
+Config.ShipInitialHealth = 10
+Config.ShipMaxHealth = 25              // (was 28)
+Config.ShipInitialCannons = 1
+Config.ShipMaxCannons = 4
+Config.ShipCargoLoss = 1               // number of items dropped as loot when player is sunk
+Config.MaxCargo = 8
+
+//--- Pirate Ship Upgrading ---//
+Config.UseGenericShipUpgrades = false
+Config.ShipMaxUpgradePerArea = 3
+
+//---- Pirate Ship Movement ----//
+// Speeds are measured in hexes per second (higher number => faster movement)
+Config.ShipMaxMoveRate = 1.33              // MaxMoveRate is only used if the player can buy upgrades
+Config.ShipInitialMoveRate = 0.83          // Speed = InitialRate + DecreasePerCannon * NumCannons
+Config.ShipSpeedDecreasePerCannon = 0.125
+Config.ShipsCanOverlap = false			   // "false" lets multiple ships occupy same hex, "true" only allows one ship per hex
+
+//---- Town Control ----/
+Config.TownHealthAfterPlayerCapture = 5     // Instant initial health of Town after player takes it over
+Config.TownTimeBeforeAutoHeal = 5.0			// How long after a city exits combat before it starts auto-healing
+Config.TownCaptureTime = 5.0				// How long player has to sit in port to take a town in seconds
+Config.TownCaptureAdditionalPlayerBonus = 1.0	// Percentage speed increase additional players add to town capture
+Config.TownCaptureAbandonedFallTime	= 5.0	// How long it takes a partially owned town to go neutral if abandoned
+Config.TownCaptureRivalTeamFallTime = 0.5	// How long it takes a partially owned town to go neutral if a rival team is in port
+
+//---- Town Workers ----//
+Config.TownMaxWorkersPerResource = 1
+Config.TownCaptureRewardPerWorker = 1
+
+//---- Pirate Base Combat ----//
+Config.PirateBaseFiringAngle = 60
+
+//---- Curse ----//
+Config.CurseSteal = 2	                    // maximum number of items to steal from another player (was 3)
+Config.GhostTime = 30.0		// How many seconds of invisibility ghost card gives
+Config.GhostCombatAmnesty = 1.0	// How many seconds before enemies will attack ghosted ships
+
+//---- Audio ----//
+//Config.TimedGameGongDelay = 1.5
+
+
+
+//--- Cost   ---
+// Following are hard coded in the game.  Ask a friendly programmer to change them or to expose them. 
+//Config.CursesAvailable
+//Config.TownUpgradeCost
