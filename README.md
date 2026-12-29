@@ -2,8 +2,29 @@
 
 Age of Booty is a pirate-themed casual real-time strategy (RTS) video game originally developed by Certain Affinity and published by Capcom. This repository contains the source code, game engine, and assets used to build the game.
 
-
 ![age-of-booty Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (C++/C)"]
+        UI["XuiLayer.cpp, cpp_re.cpp"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["Search, SearchReply"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Project Structure
 
